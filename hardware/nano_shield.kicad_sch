@@ -8575,7 +8575,7 @@
 		)
 		(uuid "346e4152-036e-4629-9c15-6c9995c91d31")
 	)
-	(label "D0{slash}RX"
+	(label "D1{slash}TX"
 		(at 147.32 172.72 0)
 		(effects
 			(font
@@ -8855,7 +8855,7 @@
 		)
 		(uuid "b94db283-0dcb-48f8-b529-15f0d8e0e3f4")
 	)
-	(label "D1{slash}TX"
+	(label "D0{slash}RX"
 		(at 147.32 175.26 0)
 		(effects
 			(font
