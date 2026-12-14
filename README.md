@@ -13,13 +13,16 @@ barrel-jack and screw-terminal power input, and a separate servo supply. 68 × 5
 
 ## Building and using
 
-- **The Nano must sit in sockets.** U1 (3.3 V regulator), C9, C10 and C11 (the servo rail's
-  220 µF bulk capacitor, 6.2 mm tall) are under it. Solder them before the two 1×15 female
-  sockets for A1. Solder Q1 before J7 and C3, which leave little room
-  beside it.
-- **VIN, J7 or J33:** the barrel jack or the screw terminal, 7–12 V, one at a time: they are joined
-  ahead of Q1, which protects the board from a reversed input on either, but not one supply from
-  the other.
+- **The Nano must sit in sockets:** standard 8.5 mm female headers, not low-profile ones. U1
+  (3.3 V regulator), C9, C10 and C11 (the servo rail's 220 µF bulk capacitor, 6.2 mm tall) are
+  under it. Solder them before the two 1×15 female sockets for A1. C11 sits under the Nano's USB
+  end: check its 6.2 mm against the underside of the Nano in use, since some CH340 clones carry
+  a crystal about 4.2 mm tall over that spot. Solder Q1 before J7 and C3, which leave little
+  room beside it.
+- **VIN, J7 or J33:** the barrel jack or the screw terminal, 7–12 V (7–9 V keeps the Nano's
+  regulator cool), one at a time: they are joined ahead of Q1, which protects the board from a
+  reversed input on either, but not one supply from the other. J25 ("VIN") and J26 ("GND")
+  give access to the protected input.
 - **Servo supply, J5:** "+" (the pin toward J37) and "-" are marked beside it. J5 has no reverse
   protection, so check the polarity before connecting. The rail's 0.8 mm tracks and 2.54 mm
   headers carry about 2-3 A in total across all servo outputs.
