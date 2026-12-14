@@ -135,7 +135,6 @@
 			(outputdirectory "outputs")
 		)
 	)
-	(property "SOURCE_STAMP" "UNSTAMPED")
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "0a8337a0-697e-44df-acaf-de01931a5eb6")
