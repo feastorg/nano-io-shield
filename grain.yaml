@@ -8,7 +8,7 @@ category: "shield"
 summary: "IO breakout shield for Nano-format boards: GVS rows, I2C, UART and SPI sockets, servo supply."
 
 version:
-  hardware: null
+  hardware: "r1"
 
 license:
   hardware: "CERN-OHL-S-2.0"
@@ -30,4 +30,4 @@ firmware: null
 
 metadata:
   tags: ["nano", "shield", "breakout"]
-  updated: "2026-12-13"
+  updated: "2026-12-14"
