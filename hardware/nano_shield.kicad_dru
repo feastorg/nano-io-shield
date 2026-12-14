@@ -6,3 +6,18 @@
 (rule "Regulator parts under the socketed Nano"
 	(condition "(A.Reference == 'A1' && (B.Reference == 'U1' || B.Reference == 'C9' || B.Reference == 'C10')) || (B.Reference == 'A1' && (A.Reference == 'U1' || A.Reference == 'C9' || A.Reference == 'C10'))")
 	(constraint courtyard_clearance (min -50mm)))
+
+# The breakout blocks (digital GND/VSP/signal, analog signal/5V/GND, I2C
+# 5V/GND/SCL/SDA) are rows of 1xN headers 2.54 mm apart, so a 3-pin servo
+# plug or a Dupont housing spans them. Their courtyards overlap by 0.33 mm;
+# allow that between headers of the same block only.
+(rule "Breakout header rows at 2.54 mm"
+	(condition "((A.Reference == 'J1' || A.Reference == 'J2' || A.Reference == 'J3' || A.Reference == 'J4' || A.Reference == 'J8' || A.Reference == 'J9' || A.Reference == 'J10' || A.Reference == 'J11' || A.Reference == 'J14' || A.Reference == 'J15' || A.Reference == 'J16' || A.Reference == 'J17') && (B.Reference == 'J1' || B.Reference == 'J2' || B.Reference == 'J3' || B.Reference == 'J4' || B.Reference == 'J8' || B.Reference == 'J9' || B.Reference == 'J10' || B.Reference == 'J11' || B.Reference == 'J14' || B.Reference == 'J15' || B.Reference == 'J16' || B.Reference == 'J17')) || ((A.Reference == 'J27' || A.Reference == 'J28' || A.Reference == 'J31' || A.Reference == 'J32' || A.Reference == 'J35' || A.Reference == 'J36') && (B.Reference == 'J27' || B.Reference == 'J28' || B.Reference == 'J31' || B.Reference == 'J32' || B.Reference == 'J35' || B.Reference == 'J36')) || ((A.Reference == 'J21' || A.Reference == 'J24' || A.Reference == 'J30' || A.Reference == 'J34') && (B.Reference == 'J21' || B.Reference == 'J24' || B.Reference == 'J30' || B.Reference == 'J34'))")
+	(constraint courtyard_clearance (min -0.5mm)))
+
+# Their silkscreen outlines meet the same way: the end and pin-1 strokes of
+# one row run 0.22 mm into the next row's.
+(rule "Breakout header outlines at 2.54 mm"
+	(layer "F.SilkS")
+	(condition "((A.memberOfFootprint('J1') || A.memberOfFootprint('J2') || A.memberOfFootprint('J3') || A.memberOfFootprint('J4') || A.memberOfFootprint('J8') || A.memberOfFootprint('J9') || A.memberOfFootprint('J10') || A.memberOfFootprint('J11') || A.memberOfFootprint('J14') || A.memberOfFootprint('J15') || A.memberOfFootprint('J16') || A.memberOfFootprint('J17')) && (B.memberOfFootprint('J1') || B.memberOfFootprint('J2') || B.memberOfFootprint('J3') || B.memberOfFootprint('J4') || B.memberOfFootprint('J8') || B.memberOfFootprint('J9') || B.memberOfFootprint('J10') || B.memberOfFootprint('J11') || B.memberOfFootprint('J14') || B.memberOfFootprint('J15') || B.memberOfFootprint('J16') || B.memberOfFootprint('J17'))) || ((A.memberOfFootprint('J27') || A.memberOfFootprint('J28') || A.memberOfFootprint('J31') || A.memberOfFootprint('J32') || A.memberOfFootprint('J35') || A.memberOfFootprint('J36')) && (B.memberOfFootprint('J27') || B.memberOfFootprint('J28') || B.memberOfFootprint('J31') || B.memberOfFootprint('J32') || B.memberOfFootprint('J35') || B.memberOfFootprint('J36'))) || ((A.memberOfFootprint('J21') || A.memberOfFootprint('J24') || A.memberOfFootprint('J30') || A.memberOfFootprint('J34')) && (B.memberOfFootprint('J21') || B.memberOfFootprint('J24') || B.memberOfFootprint('J30') || B.memberOfFootprint('J34')))")
+	(constraint silk_clearance (min -0.5mm)))
