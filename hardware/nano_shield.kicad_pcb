@@ -15769,28 +15769,6 @@
 			(justify bottom)
 		)
 	)
-	(gr_text "EXT"
-		(at 107.95 54.52 0)
-		(layer "F.SilkS")
-		(uuid "8f5844b1-5748-413a-851b-fec14de6143f")
-		(effects
-			(font
-				(size 1 0.8)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "5V"
-		(at 108.45 59.6 0)
-		(layer "F.SilkS")
-		(uuid "b7254485-1e88-4653-ab4f-a362bbc2e724")
-		(effects
-			(font
-				(size 1 0.8)
-				(thickness 0.15)
-			)
-		)
-	)
 	(gr_text "D13 D12"
 		(at 119.8 62.4 0)
 		(layer "F.SilkS")
@@ -16114,6 +16092,30 @@
 				(bold yes)
 			)
 			(justify left bottom)
+		)
+	)
+	(gr_text "EXT"
+		(at 107.95 54.52 0)
+		(layer "F.SilkS")
+		(uuid "8f5844b1-5748-413a-851b-fec14de6143f")
+		(effects
+			(font
+				(size 1 0.8)
+				(thickness 0.2)
+				(bold yes)
+			)
+		)
+	)
+	(gr_text "5V"
+		(at 108.45 59.6 0)
+		(layer "F.SilkS")
+		(uuid "b7254485-1e88-4653-ab4f-a362bbc2e724")
+		(effects
+			(font
+				(size 1 0.8)
+				(thickness 0.2)
+				(bold yes)
+			)
 		)
 	)
 	(gr_text "5V <-> 3V3"
@@ -18585,14 +18587,6 @@
 		(uuid "0f3efe5a-dc6c-470f-b641-567ca64ea38a")
 	)
 	(segment
-		(start 109.9825 59.9325)
-		(end 109.9825 55)
-		(width 0.8)
-		(layer "F.Cu")
-		(net "/VSP_IN")
-		(uuid "3bee8d7c-83d1-480a-bcfd-18847af1e1cc")
-	)
-	(segment
 		(start 103.7 61.75)
 		(end 108.6525 61.75)
 		(width 0.8)
@@ -18602,7 +18596,7 @@
 	)
 	(segment
 		(start 109.9825 63.08)
-		(end 109.9825 59.9325)
+		(end 109.9825 55)
 		(width 0.8)
 		(layer "F.Cu")
 		(net "/VSP_IN")
@@ -18753,8 +18747,8 @@
 		(uuid "e28c88c4-8c0b-4649-a56b-6d4bff4f1795")
 	)
 	(segment
-		(start 112.56 57.13)
-		(end 115.565 57.13)
+		(start 112.05 57.06)
+		(end 115.635 57.06)
 		(width 0.8)
 		(layer "F.Cu")
 		(net "VSP")
@@ -18769,7 +18763,7 @@
 		(uuid "69fc7c1e-5f72-470e-b096-77a9df90f725")
 	)
 	(segment
-		(start 115.565 57.13)
+		(start 115.635 57.06)
 		(end 115.99 56.705)
 		(width 0.8)
 		(layer "F.Cu")
