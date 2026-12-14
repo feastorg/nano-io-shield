@@ -16542,6 +16542,19 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "FTDI"
+		(at 153.3 64.55 0)
+		(layer "F.SilkS")
+		(uuid "9dcc14f5-b7ba-4d4a-b5a4-9780aec99e00")
+		(effects
+			(font
+				(size 1 0.8)
+				(thickness 0.16)
+				(bold yes)
+			)
+			(justify bottom)
+		)
+	)
 	(gr_text "GND"
 		(at 151.2 67.7 90)
 		(layer "F.SilkS")
