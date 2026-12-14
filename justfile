@@ -29,7 +29,7 @@ drc:
 # Bill of materials from the schematic, one row per value, footprint and MPN; in build/bom.csv
 bom:
     mkdir -p build
-    {{kicad_cli}} sch export bom --fields "Reference,Value,Footprint,MPN,QUANTITY" --labels "Refs,Value,Footprint,MPN,Qty" --group-by "Value,Footprint,MPN" --ref-range-delimiter "" -o build/bom.csv hardware/{{board}}.kicad_sch
+    {{kicad_cli}} sch export bom --fields "Reference,Value,Footprint,Manufacturer,MPN,QUANTITY" --labels "Refs,Value,Footprint,Manufacturer,MPN,Qty" --group-by "Value,Footprint,MPN" --ref-range-delimiter "" -o build/bom.csv hardware/{{board}}.kicad_sch
 
 # Remove reports
 clean:

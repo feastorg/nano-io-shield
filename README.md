@@ -38,21 +38,15 @@ barrel-jack and screw-terminal power input, and a separate servo supply. 68 × 5
 
 ## Bill of materials
 
-The schematic is the BOM: each part carries its MPN, and J38/J39 (the Nano's two 1×15 female
-sockets) and JP1 (J37's shunt) are BOM-only parts, not on the board. `just bom` writes
-`build/bom.csv`, one row per value, footprint and MPN; without `just`:
+The schematic is the BOM: each part carries its manufacturer and MPN, and J38/J39 (the Nano's
+two 1×15 female sockets) and JP1 (J37's shunt) are BOM-only parts, not on the board. `just bom`
+writes `build/bom.csv`, one row per value, footprint and MPN; without `just`:
 
 ```sh
-kicad-cli sch export bom --fields "Reference,Value,Footprint,MPN,QUANTITY" \
-  --labels "Refs,Value,Footprint,MPN,Qty" --group-by "Value,Footprint,MPN" \
+kicad-cli sch export bom --fields "Reference,Value,Footprint,Manufacturer,MPN,QUANTITY" \
+  --labels "Refs,Value,Footprint,Manufacturer,MPN,Qty" --group-by "Value,Footprint,MPN" \
   --ref-range-delimiter "" -o build/bom.csv hardware/nano_shield.kicad_sch
 ```
-
-Still to choose (MPN empty in the schematic):
-
-- the male pin headers: 1×02, 1×03, 1×04 and 1×05, 2.54 mm, vertical, through-hole;
-- J7: a DC barrel jack matching `Connector_BarrelJack:BarrelJack_Horizontal`;
-- JP1: a 2.54 mm shunt rated at least 3 A, since it carries the whole servo current.
 
 ## Before ordering
 
