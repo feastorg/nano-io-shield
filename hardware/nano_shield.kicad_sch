@@ -16609,7 +16609,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 147.32) (xy 73.66 147.32)
+			(xy 76.2 147.32) (xy 66.04 147.32)
 		)
 		(stroke
 			(width 0)
@@ -16618,12 +16618,12 @@
 		(uuid "4f0a9826-56ea-49d4-8506-5c291437491b")
 	)
 	(label "VSP_IN"
-		(at 73.66 147.32 180)
+		(at 66.04 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "e967a51d-69ca-4577-9434-6476a96982a2")
 	)
