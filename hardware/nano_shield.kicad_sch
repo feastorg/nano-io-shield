@@ -4764,7 +4764,7 @@
 		)
 		(uuid "317625a6-fbb4-428d-ad18-867e764e989c")
 	)
-	(text "+12V IN"
+	(text "7-12V IN"
 		(exclude_from_sim no)
 		(at 30.48 38.354 0)
 		(effects
@@ -4910,7 +4910,7 @@
 		)
 		(uuid "e18384e7-b432-4c53-bca4-9efa9d14531d")
 	)
-	(text "VIN Input, Reverse-Protected"
+	(text "VIN Input"
 		(exclude_from_sim no)
 		(at 80.518 30.48 0)
 		(effects
@@ -17656,7 +17656,7 @@
 		(dnp no)
 		(uuid "931ef44e-61f6-4e44-a807-6c90e51111cf")
 		(property "Reference" "Q1"
-			(at 55.88 45.72 90)
+			(at 60.96 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17667,7 +17667,7 @@
 			)
 		)
 		(property "Value" "AO3407A"
-			(at 55.88 48.26 90)
+			(at 60.96 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
