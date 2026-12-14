@@ -1,0 +1,33 @@
+grain_schema_version: "1.0"
+
+id: "nano-io-shield"
+name: "Nano IO Shield"
+status: "prototype"
+category: "shield"
+
+summary: "IO breakout shield for Nano-format boards: GVS rows, I2C, UART and SPI sockets, servo supply."
+
+version:
+  hardware: null
+
+license:
+  hardware: "CERN-OHL-S-2.0"
+  firmware: null
+  documentation: null
+
+repository:
+  url: "https://github.com/feastorg/nano-io-shield"
+
+compatibility: ["Arduino Nano", "Arduino Nano Every"]
+
+related_slices: null
+
+hardware:
+  form_factor: "arduino-nano-shield"
+  pcb_layers: 2
+
+firmware: null
+
+metadata:
+  tags: ["nano", "shield", "breakout"]
+  updated: "2026-12-13"
