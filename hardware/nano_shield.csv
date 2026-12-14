@@ -11,5 +11,4 @@
 "J21,J24,J30,J34","Conn_01x05_Pin","Proto:PinHeader_1x05_P2.54mm_Vertical_TightCY","~","4","","",""
 "J37","VSP_SEL","Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical","~","1","","",""
 "R1","1k","Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder","~","1","","",""
-"R2","10k","Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder","~","1","","",""
 "SW2","SW_Slide_DPDT","Button_Switch_SMD:SW_DPDT_CK_JS202011JCQN","~","1","","",""
