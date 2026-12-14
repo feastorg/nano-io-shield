@@ -1,10 +1,11 @@
 (version 1)
 
 # The Nano (A1) plugs into 2.54 mm female sockets about 8.5 mm tall, so the
-# 3.3 V regulator and its capacitors sit under its body. Its courtyard covers
-# the whole module outline; allow overlap with these three parts only.
-(rule "Regulator parts under the socketed Nano"
-	(condition "(A.Reference == 'A1' && (B.Reference == 'U1' || B.Reference == 'C9' || B.Reference == 'C10')) || (B.Reference == 'A1' && (A.Reference == 'U1' || A.Reference == 'C9' || A.Reference == 'C10'))")
+# 3.3 V regulator and its capacitors, and the servo rail's 6.2 mm tall bulk
+# capacitor C11, sit under its body. Its courtyard covers the whole module
+# outline; allow overlap with these four parts only.
+(rule "Parts under the socketed Nano"
+	(condition "(A.Reference == 'A1' && (B.Reference == 'U1' || B.Reference == 'C9' || B.Reference == 'C10' || B.Reference == 'C11')) || (B.Reference == 'A1' && (A.Reference == 'U1' || A.Reference == 'C9' || A.Reference == 'C10' || A.Reference == 'C11'))")
 	(constraint courtyard_clearance (min -50mm)))
 
 # The breakout blocks (digital GND/VSP/signal, analog signal/5V/GND, I2C
@@ -20,4 +21,11 @@
 (rule "Breakout header outlines at 2.54 mm"
 	(layer "F.SilkS")
 	(condition "((A.memberOfFootprint('J1') || A.memberOfFootprint('J2') || A.memberOfFootprint('J3') || A.memberOfFootprint('J4') || A.memberOfFootprint('J8') || A.memberOfFootprint('J9') || A.memberOfFootprint('J10') || A.memberOfFootprint('J11') || A.memberOfFootprint('J14') || A.memberOfFootprint('J15') || A.memberOfFootprint('J16') || A.memberOfFootprint('J17')) && (B.memberOfFootprint('J1') || B.memberOfFootprint('J2') || B.memberOfFootprint('J3') || B.memberOfFootprint('J4') || B.memberOfFootprint('J8') || B.memberOfFootprint('J9') || B.memberOfFootprint('J10') || B.memberOfFootprint('J11') || B.memberOfFootprint('J14') || B.memberOfFootprint('J15') || B.memberOfFootprint('J16') || B.memberOfFootprint('J17'))) || ((A.memberOfFootprint('J27') || A.memberOfFootprint('J28') || A.memberOfFootprint('J31') || A.memberOfFootprint('J32') || A.memberOfFootprint('J35') || A.memberOfFootprint('J36')) && (B.memberOfFootprint('J27') || B.memberOfFootprint('J28') || B.memberOfFootprint('J31') || B.memberOfFootprint('J32') || B.memberOfFootprint('J35') || B.memberOfFootprint('J36'))) || ((A.memberOfFootprint('J21') || A.memberOfFootprint('J24') || A.memberOfFootprint('J30') || A.memberOfFootprint('J34')) && (B.memberOfFootprint('J21') || B.memberOfFootprint('J24') || B.memberOfFootprint('J30') || B.memberOfFootprint('J34')))")
+	(constraint silk_clearance (min -0.5mm)))
+
+# C11 sits under the Nano's USB end. The module's "USB" outline crosses C11's
+# body outline; both are covered by the fitted Nano.
+(rule "C11 under the Nano's USB marking"
+	(layer "F.SilkS")
+	(condition "(A.memberOfFootprint('A1') && B.memberOfFootprint('C11')) || (A.memberOfFootprint('C11') && B.memberOfFootprint('A1'))")
 	(constraint silk_clearance (min -0.5mm)))

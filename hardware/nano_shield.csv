@@ -3,6 +3,7 @@
 "C1,C2,C4,C5,C6,C7,C8","0.1u","Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder","~","7","","",""
 "C3","47u 25V","Capacitor_SMD:CP_Elec_6.3x7.7","~","1","","",""
 "C9,C10","1u 25V X7R","Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder","~","2","","",""
+"C11","220u 16V","Capacitor_SMD:CP_Elec_8x6.2","~","1","","",""
 "J1,J2,J3,J4,J8,J9,J10,J11,J14,J15,J16,J17,J27,J28,J31,J32,J35,J36","Conn_01x04_Pin","Proto:PinHeader_1x04_P2.54mm_Vertical_TightCY","~","18","","",""
 "J5,J33","Screw_Terminal_01x02","TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal","~","2","","",""
 "J6,J13,J19,J22,J23,J25,J26","Conn_01x02_Pin","Proto:PinHeader_1x02_P2.54mm_Vertical_TightCY","~","7","","",""
