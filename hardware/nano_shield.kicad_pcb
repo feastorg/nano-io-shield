@@ -135,6 +135,7 @@
 			(outputdirectory "outputs")
 		)
 	)
+	(property "SOURCE_STAMP" "UNSTAMPED")
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "0a8337a0-697e-44df-acaf-de01931a5eb6")
@@ -181,6 +182,30 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1ff4574e-a68e-4db8-8a1f-ddf82369da43")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "32939e24-164d-4b26-bb55-0d2042c88aff")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1c33e64-a67f-47ed-9af7-b4132c9486a5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -447,6 +472,18 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3128a1fd-3e7b-44d3-9db4-184a3835d27a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/a4a67174-c037-4e1b-9307-c66583895a00")
 		(sheetname "/")
@@ -641,6 +678,30 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "353e5526-1da2-4d2f-bd1f-5273f8a8c3fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fccae2d9-69ad-4925-9212-0195da93888e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "321fc458-7064-4fa5-8735-17e275b5ab6c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -890,6 +951,30 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4d5960b5-7a9a-42f4-a09d-54e5e0d73813")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PRPC005SAAN-RC"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4828c8e-72b9-4e5b-b642-28e2ccd32cf1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce5e82f8-1e92-4680-bba0-6f034f961524")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1172,6 +1257,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "db15084c-f2ea-4fd6-b5de-db325614aabc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Inc"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c5b511f-1208-41ec-b5bf-5bae373b135f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1555,6 +1652,30 @@
 				)
 			)
 		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b19ee42f-07f5-4c97-bd8d-de8c3351cdd8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f84d176-9e90-465d-bf95-b3eabfe23c76")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/31d4a2a7-7a17-41cb-b856-7c1408221644")
 		(sheetname "/")
@@ -1814,6 +1935,18 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d447bc43-ad38-4c19-a7a2-bf38229215dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/eec68f3b-46f0-4d8d-9b97-d164d8bd155b")
 		(sheetname "/")
@@ -2008,6 +2141,30 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "83e0a6e4-57ca-4edf-81ab-0ecfea80c666")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PRPC005SAAN-RC"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2e38fe46-7075-4202-b39d-482369fde7a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6f873c02-2e97-4db1-89e7-0f113b2d8a23")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2282,6 +2439,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "53593d27-0e11-43c7-af55-45a49f07814d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Arduino"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5c2aff2f-d11b-434f-bd3c-a0094f8f0d7c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3024,6 +3193,30 @@
 				)
 			)
 		)
+		(property "MPN" "PRPC002SAAN-RC"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e9ae5d0-30ca-42ed-8c1f-85a3dcc71729")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0666327-76db-470b-bf8f-278d08e76247")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/5721d773-b305-414b-9d82-2eb85a25605d")
 		(sheetname "/")
@@ -3254,6 +3447,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "baae3406-c2b6-486f-b992-f0952ea74869")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09718c74-2d1d-4016-8d84-4af11a7fb430")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3561,6 +3766,30 @@
 				)
 			)
 		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "786572c6-92f9-4b0d-a73e-72385d90d238")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1481ba9-bc95-47b6-9938-da6e39c86780")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/4f86fb41-fc46-4fab-a8a9-973e2fea0c19")
 		(sheetname "/")
@@ -3821,6 +4050,18 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10571f63-2a89-4eb9-b839-2bd6502ccf4b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/4db29c56-7f0b-44c2-ac04-449b1d01c02e")
 		(sheetname "/")
@@ -4015,6 +4256,30 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ad756ec1-9f23-4c68-98c7-0209822e29dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec03342f-38ca-4a5f-a311-2b7aa32bc72f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6542ec1c-5b0e-43c4-9f8b-ee66ea7c333d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4292,6 +4557,18 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "244519e2-c5e6-49f0-a6a0-f07897315690")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/4d0c9763-70e0-4f93-9ecd-e16182312eae")
 		(sheetname "/")
 		(sheetfile "nano_shield.kicad_sch")
@@ -4425,6 +4702,30 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "06f732b3-584f-412c-8b6b-f06dd95984cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "708a16c7-6286-43ed-82b0-39ace5bb0bf6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c21bc032-d24d-4be4-9f4c-9471c38df187")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4691,6 +4992,18 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27f7f069-a040-45dd-9916-142805d07729")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/c0b3743e-4f5e-478f-81db-248a0118d151")
 		(sheetname "/")
@@ -4897,6 +5210,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ccf4821d-7de0-454e-b679-cc2db73ce17b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "daeddfdc-a70c-4dd2-98e4-2d0349a98ea9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5230,6 +5555,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b90d56fa-e534-4d35-ab6b-18008290866b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "4UCON"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a1e7a04-8140-4ebc-836c-d6b0eaa2cb14")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5577,6 +5914,30 @@
 				)
 			)
 		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5061c8c9-4153-4302-b94b-d69da2111b03")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1bacbec7-2c7f-45e1-b067-1207f1ff0474")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/8e8fad22-9942-4615-822d-fd9246ac8a3e")
 		(sheetname "/")
@@ -5826,6 +6187,30 @@
 				)
 			)
 		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "525f9029-7f45-4bd0-af23-b2524f428472")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed1da964-b07f-4e39-b48a-14240eedee8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/634459ca-9742-40bb-a704-4a9b2b2e384c")
 		(sheetname "/")
@@ -6068,6 +6453,30 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "44137c0d-15da-42eb-bc4a-e6903672753b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PRPC002SAAN-RC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c524c7c7-d569-4681-a16c-46540567568d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e20a40dd-2a4a-4048-b311-d1937fc964c8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6412,6 +6821,18 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a8e9d72e-45a0-4106-8e80-d7622b673247")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/2c52ed3c-5ab9-4c53-b3cd-57334ac18ed4")
 		(sheetname "/")
@@ -6733,6 +7154,30 @@
 				)
 			)
 		)
+		(property "MPN" "PRPC005SAAN-RC"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "439bc2ca-28b3-497b-b1ce-7ad355c22d93")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c7a6b379-c1fe-4fc6-87d9-3e22d8e48082")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/53ec4ea4-24f0-4b5a-9ae1-513b3d5cdeb7")
 		(sheetname "/")
@@ -6985,6 +7430,30 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dd2ebc97-65d5-4945-95d5-d43a60eb5a4e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "025f098a-48d6-4032-aca8-12199c832563")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "34204ec0-1e00-4a2c-b372-9358f3be665e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7251,6 +7720,18 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0a81a79-9cf6-455c-94f9-ce39c0bbc7fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/52bcdffd-e14e-46d1-a9e8-0fcc9bc67505")
 		(sheetname "/")
@@ -7456,6 +7937,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f306b6bd-d8d6-4f31-98c5-12ffdfb2b36a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "98146876-7b92-46e1-b1d5-9092d6e42fd1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7680,6 +8173,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "188e8bbd-89cc-4823-86bd-8f34a1587042")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "AOS"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19858921-1ec9-4d4d-9f7e-0134b0cb2190")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8051,6 +8556,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cfb06c80-0716-4a86-bf8b-9bf03e325d8b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a745b457-1d34-4651-ae7f-1dc5a5e0fb33")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8502,6 +9019,18 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "665c553e-daec-46aa-8e61-d76777b88c1c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/42f251ff-a006-4cb1-8ca1-7a688076fd6e")
 		(sheetname "/")
@@ -8823,6 +9352,30 @@
 				)
 			)
 		)
+		(property "MPN" "PRPC002SAAN-RC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f7aad52-bce8-442e-81e9-fd88c849e301")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07c33398-d696-4efa-8eef-35f9fa00ec20")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/a88a79fa-4823-43d0-b86f-b3ba664c9c1b")
 		(sheetname "/")
@@ -9042,6 +9595,30 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "11474970-309e-427e-8cec-53802411e789")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5219a1cc-5e09-4ecb-88ed-417f58cc6a04")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "86fa8de4-78cd-4e68-b888-bd715221c9aa")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9292,6 +9869,30 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4385d4df-0895-4d94-b1bc-894de7f1085b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PJ-002AH"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5ebdbd4d-a5c4-478d-b9ae-961935a01582")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Same Sky"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c011c20e-475e-4215-87af-ac1d37e4d8f1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9697,6 +10298,18 @@
 				)
 			)
 		)
+		(property "Manufacturer" "C&K"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "86388c60-5ac9-4507-9859-3fd7e5bef873")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/81794c16-8d2c-490d-ba80-fbd218a19f66")
 		(sheetname "/")
 		(sheetfile "nano_shield.kicad_sch")
@@ -10063,6 +10676,30 @@
 				)
 			)
 		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c33ef63c-b992-4680-b997-8c18687cccc4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "17d413b0-2731-409c-a530-5eb8860ce016")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/753a07de-b355-4b67-b865-f609e781a98b")
 		(sheetname "/")
@@ -10304,6 +10941,30 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b7441bdf-b26d-4aba-bf39-3482da09ad47")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PRPC002SAAN-RC"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e5e9128-d10f-4c8a-a4bd-e1d563baa7de")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2fe9838-a7c0-440c-8ba7-2fa4b74d25ba")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10647,6 +11308,18 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b1850685-9987-4f5f-a11a-2c70db61900c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/8281ab68-c998-4d7e-af95-73d34b2b4935")
 		(sheetname "/")
@@ -10841,6 +11514,30 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f613b2fe-ff5d-4bdc-99c0-81785cb91e7a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d72abacf-c2ca-4553-a5eb-2961bceb9b2d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46ce51ab-e89a-48b1-a1b6-4e7c9299ce2d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11195,6 +11892,30 @@
 				)
 			)
 		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "165eb720-3147-4fd5-8f4e-6333062fd49f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0a0691a-ef93-4e9c-a80e-0d443a57ed7b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/cffe3681-3414-44f9-9832-430a3905f83a")
 		(sheetname "/")
@@ -11459,6 +12180,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "673f7066-bf32-4059-afe8-5c2596ba9616")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0b18ae5-7433-4cef-90db-ebbebc4f7416")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11917,6 +12650,18 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Yageo"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "610d31c8-64cf-4dd9-b9af-6561877bf1a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/2463c2e5-532b-4cf2-a158-051b3132f967")
 		(sheetname "/")
 		(sheetfile "nano_shield.kicad_sch")
@@ -12063,6 +12808,30 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PRPC003SAAN-RC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5437741-d3ad-41ae-98a2-bf59f740b340")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "506831db-382d-42c5-af2d-cbf4f0cfabe8")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -12297,6 +13066,30 @@
 				)
 			)
 		)
+		(property "MPN" "PRPC002SAAN-RC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b511f114-5dde-4b36-8e53-1d772c0a5917")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c5b73e35-572f-49a1-bc65-911a95a68205")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/a81506b5-7644-47f9-a5f5-0bbafcce59ee")
 		(sheetname "/")
@@ -12523,6 +13316,30 @@
 				)
 			)
 		)
+		(property "MPN" "PRPC002SAAN-RC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a9a9990-0161-4c1a-9856-e1b8551cfa2e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "73ca9aeb-95e2-4ab1-aff4-4a41289203b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/16346195-c606-4ffb-9e3a-225d47b5e652")
 		(sheetname "/")
@@ -12742,6 +13559,30 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "250c5d08-a58f-4e3c-a44a-64346e23fb11")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a81b631b-c866-43ed-a6f2-7f0fdd989f85")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7fffe159-9a8a-483c-8a3b-f87dcd367a78")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12997,6 +13838,30 @@
 				)
 			)
 		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5895c937-8545-4649-9df1-817774d2791f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d7ccf00-3df9-412a-8a45-7a963f0ef5ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/d706be1d-ecab-4291-9c26-52d13bf23595")
 		(sheetname "/")
@@ -13245,6 +14110,30 @@
 				)
 			)
 		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "08095bf8-e4d3-4d26-a484-5e76392a8df3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57fde340-2c39-46c6-8a65-e2c562cdce26")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/905a2bb2-dc6d-47f0-83fb-3050585f8ec8")
 		(sheetname "/")
@@ -13486,6 +14375,30 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "639db3f0-2a27-4950-81c9-edf467abae51")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PRPC005SAAN-RC"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9984f607-96ea-4bb3-bc97-a9b7e132efa4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6f934c4-2534-4a70-8fb2-31c979b4914c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13757,6 +14670,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "926cf858-3440-4b16-af6c-266dc920bd86")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a4d8cc4-5590-47b2-924b-ecde3069fa5b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14086,6 +15011,30 @@
 				)
 			)
 		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a8e64f5-fc1e-43ae-9158-6d7dbc602711")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72cb95d4-5961-4b3a-a548-df2f59434a52")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/72afb8d4-deec-4d4b-8246-9a1afb6bd0ef")
 		(sheetname "/")
@@ -14334,6 +15283,30 @@
 				)
 			)
 		)
+		(property "MPN" "PRPC002SAAN-RC"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "21f02530-7fef-4a6a-9b2d-3b3649677551")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6d585ce-f540-4d54-98c9-216499ec406c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/1faaf5eb-26c3-4b2c-96a6-6eed4c682e9f")
 		(sheetname "/")
@@ -14565,6 +15538,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e3994a72-5d93-4c21-9442-9fb79a6be8b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "4UCON"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb62dba1-5093-4e47-9938-8c99842a4294")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14905,6 +15890,30 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f2d8e1cb-2b6c-4e69-b7ed-820b06c5548c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6838119c-e77b-4a69-9676-7300a8c10abd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d498119-72c2-427c-a93d-f01380fc6262")
 			(effects
 				(font
 					(size 1.27 1.27)
