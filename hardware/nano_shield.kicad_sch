@@ -13989,7 +13989,7 @@
 		(dnp no)
 		(uuid "8281ab68-c998-4d7e-af95-73d34b2b4935")
 		(property "Reference" "C6"
-			(at 141.097 166.751 90)
+			(at 139.827 166.751 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
