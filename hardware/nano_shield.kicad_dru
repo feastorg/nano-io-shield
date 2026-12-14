@@ -8,13 +8,16 @@
 	(condition "(A.Reference == 'A1' && (B.Reference == 'U1' || B.Reference == 'C9' || B.Reference == 'C10' || B.Reference == 'C11')) || (B.Reference == 'A1' && (A.Reference == 'U1' || A.Reference == 'C9' || A.Reference == 'C10' || A.Reference == 'C11'))")
 	(constraint courtyard_clearance (min -50mm)))
 
-# The breakout blocks (digital GND/VSP/signal, analog signal/5V/GND, I2C
-# 5V/GND/SCL/SDA) are rows of 1xN headers 2.54 mm apart, so a 3-pin servo
-# plug or a Dupont housing spans them. Their courtyards overlap by 0.33 mm;
-# allow that between headers of the same block only.
-(rule "Breakout header rows at 2.54 mm"
-	(condition "((A.Reference == 'J1' || A.Reference == 'J2' || A.Reference == 'J3' || A.Reference == 'J4' || A.Reference == 'J8' || A.Reference == 'J9' || A.Reference == 'J10' || A.Reference == 'J11' || A.Reference == 'J14' || A.Reference == 'J15' || A.Reference == 'J16' || A.Reference == 'J17') && (B.Reference == 'J1' || B.Reference == 'J2' || B.Reference == 'J3' || B.Reference == 'J4' || B.Reference == 'J8' || B.Reference == 'J9' || B.Reference == 'J10' || B.Reference == 'J11' || B.Reference == 'J14' || B.Reference == 'J15' || B.Reference == 'J16' || B.Reference == 'J17')) || ((A.Reference == 'J27' || A.Reference == 'J28' || A.Reference == 'J31' || A.Reference == 'J32' || A.Reference == 'J35' || A.Reference == 'J36') && (B.Reference == 'J27' || B.Reference == 'J28' || B.Reference == 'J31' || B.Reference == 'J32' || B.Reference == 'J35' || B.Reference == 'J36')) || ((A.Reference == 'J21' || A.Reference == 'J24' || A.Reference == 'J30' || A.Reference == 'J34') && (B.Reference == 'J21' || B.Reference == 'J24' || B.Reference == 'J30' || B.Reference == 'J34'))")
-	(constraint courtyard_clearance (min -0.35mm)))
+# The headers and sockets sit on 2.54 mm-based grids: the breakout blocks
+# (digital GND/VSP/signal with J37, analog signal/5V/GND beside J33, I2C
+# 5V/GND/SCL/SDA) so a 3-pin servo plug or a Dupont housing spans their rows,
+# and the SPI, UART and VIN clusters at about 3 mm. The stock footprints'
+# courtyards are 3.54 mm wide, so neighbours in a cluster overlap by up to
+# 1.0 mm, and R1/C6 by 0.2 mm beside J22/J23; the parts themselves do not
+# touch. Allow that within each cluster only.
+(rule "Header clusters on a 2.54 mm grid"
+	(condition "((A.Reference == 'J1' || A.Reference == 'J2' || A.Reference == 'J3' || A.Reference == 'J4' || A.Reference == 'J8' || A.Reference == 'J9' || A.Reference == 'J10' || A.Reference == 'J11' || A.Reference == 'J14' || A.Reference == 'J15' || A.Reference == 'J16' || A.Reference == 'J17' || A.Reference == 'J37') && (B.Reference == 'J1' || B.Reference == 'J2' || B.Reference == 'J3' || B.Reference == 'J4' || B.Reference == 'J8' || B.Reference == 'J9' || B.Reference == 'J10' || B.Reference == 'J11' || B.Reference == 'J14' || B.Reference == 'J15' || B.Reference == 'J16' || B.Reference == 'J17' || B.Reference == 'J37')) || ((A.Reference == 'J27' || A.Reference == 'J28' || A.Reference == 'J31' || A.Reference == 'J32' || A.Reference == 'J35' || A.Reference == 'J36' || A.Reference == 'J33') && (B.Reference == 'J27' || B.Reference == 'J28' || B.Reference == 'J31' || B.Reference == 'J32' || B.Reference == 'J35' || B.Reference == 'J36' || B.Reference == 'J33')) || ((A.Reference == 'J21' || A.Reference == 'J24' || A.Reference == 'J30' || A.Reference == 'J34') && (B.Reference == 'J21' || B.Reference == 'J24' || B.Reference == 'J30' || B.Reference == 'J34')) || ((A.Reference == 'J6' || A.Reference == 'J13' || A.Reference == 'J19' || A.Reference == 'J12' || A.Reference == 'J18' || A.Reference == 'J20') && (B.Reference == 'J6' || B.Reference == 'J13' || B.Reference == 'J19' || B.Reference == 'J12' || B.Reference == 'J18' || B.Reference == 'J20')) || ((A.Reference == 'J22' || A.Reference == 'J23' || A.Reference == 'J29' || A.Reference == 'R1' || A.Reference == 'C6') && (B.Reference == 'J22' || B.Reference == 'J23' || B.Reference == 'J29' || B.Reference == 'R1' || B.Reference == 'C6')) || ((A.Reference == 'J25' || A.Reference == 'J26') && (B.Reference == 'J25' || B.Reference == 'J26'))")
+	(constraint courtyard_clearance (min -1.05mm)))
 
 # Their silkscreen outlines meet the same way: the end and pin-1 strokes of
 # one row run 0.22 mm into the next row's.
