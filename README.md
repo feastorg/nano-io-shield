@@ -11,6 +11,16 @@ barrel-jack and screw-terminal power input, and a separate servo supply. 68 × 5
 - Revision: r1, not yet ordered. Built as a bare PCB and hand-assembled.
 - Known issues: [open issues](https://github.com/feastorg/nano-io-shield/issues).
 
+## Building and using
+
+- **The Nano must sit in sockets.** U1 (3.3 V regulator), C9 and C10 are under it. Solder them
+  before the two 1×15 female sockets for A1.
+- **Servo rail source, J37:** shunt on 1-2 (5V) runs the servos from the Nano's 5 V; on 2-3 (EXT),
+  from the servo supply on J5.
+- **Module VCC, SW2:** slide toward "5V" for 5 V; toward "3V3" for 3.3 V from U1, about 250 mA at
+  most, and within what the Nano's 5 V supply can give. The module sockets' data lines stay at the
+  Nano's 5 V logic in both positions.
+
 ## Before ordering
 
 The pre-fab checklist and how to order from JLC are in bread-infra's
