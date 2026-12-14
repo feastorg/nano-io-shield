@@ -12763,7 +12763,7 @@
 		(dnp no)
 		(uuid "81794c16-8d2c-490d-ba80-fbd218a19f66")
 		(property "Reference" "SW2"
-			(at 121.92 132.08 0)
+			(at 121.92 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
