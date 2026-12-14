@@ -19,6 +19,9 @@ barrel-jack and screw-terminal power input, and a separate servo supply. 68 × 5
 - **VIN, J7 or J33:** the barrel jack or the screw terminal, 7–12 V, one at a time: they are joined
   ahead of Q1, which protects the board from a reversed input on either, but not one supply from
   the other.
+- **Servo supply, J5:** "+" (the pin toward J37) and "-" are marked beside it. J5 has no reverse
+  protection, so check the polarity before connecting. The rail's 0.8 mm tracks and 2.54 mm
+  headers carry about 2-3 A in total across all servo outputs.
 - **Servo rail source, J37:** shunt on 1-2 (5V) runs the servos from the Nano's 5 V; on 2-3 (EXT),
   from the servo supply on J5.
 - **Module VCC, SW2:** slide toward "5V" for 5 V; toward "3V3" for 3.3 V from U1, about 250 mA at
