@@ -4701,7 +4701,7 @@
 		)
 		(uuid "5c1b9eff-b535-421f-998e-6a5054a7432f")
 	)
-	(text "Throw A: VCC = +5V. Throw C: VCC = +3V3_LDO."
+	(text "A: VCC 5 V. C: VCC 3.3 V (U1)."
 		(exclude_from_sim no)
 		(at 106.68 155.448 0)
 		(effects
@@ -16636,7 +16636,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 204.47 138.43 90)
+		(at 204.47 138.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16646,7 +16646,7 @@
 		(dnp no)
 		(uuid "04efde96-ebb5-4aeb-a96e-6149a2597044")
 		(property "Reference" "#PWR043"
-			(at 208.28 138.43 0)
+			(at 204.47 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16657,7 +16657,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 200.914 138.43 0)
+			(at 204.47 134.874 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16810,7 +16810,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 196.85 142.24 0)
+		(at 191.77 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16820,7 +16820,7 @@
 		(dnp no)
 		(uuid "4d0c9763-70e0-4f93-9ecd-e16182312eae")
 		(property "Reference" "C9"
-			(at 199.39 140.97 0)
+			(at 194.31 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16831,7 +16831,7 @@
 			)
 		)
 		(property "Value" "1u 25V X7R"
-			(at 199.39 143.51 0)
+			(at 194.31 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16842,7 +16842,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 197.815 146.05 0)
+			(at 192.735 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16853,7 +16853,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 196.85 142.24 0)
+			(at 191.77 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16864,7 +16864,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 196.85 142.24 0)
+			(at 191.77 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16891,7 +16891,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 138.43) (xy 196.85 135.89)
+			(xy 191.77 138.43) (xy 191.77 135.89)
 		)
 		(stroke
 			(width 0)
@@ -16901,7 +16901,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 196.85 135.89 0)
+		(at 191.77 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16911,7 +16911,7 @@
 		(dnp no)
 		(uuid "35d699ba-efbf-4cd2-b097-2d6a1f8c6a39")
 		(property "Reference" "#PWR046"
-			(at 196.85 139.7 0)
+			(at 191.77 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16922,7 +16922,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 196.85 132.334 0)
+			(at 191.77 132.334 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16932,7 +16932,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 196.85 135.89 0)
+			(at 191.77 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16943,7 +16943,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 196.85 135.89 0)
+			(at 191.77 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16954,7 +16954,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 196.85 135.89 0)
+			(at 191.77 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16978,7 +16978,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 146.05) (xy 196.85 148.59)
+			(xy 191.77 146.05) (xy 191.77 148.59)
 		)
 		(stroke
 			(width 0)
@@ -16988,7 +16988,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 196.85 148.59 0)
+		(at 191.77 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16998,7 +16998,7 @@
 		(dnp no)
 		(uuid "c0685b19-86cb-4ce9-9050-3dd4545c75c6")
 		(property "Reference" "#PWR047"
-			(at 196.85 154.94 0)
+			(at 191.77 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17009,7 +17009,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 196.85 152.146 0)
+			(at 191.77 152.146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17019,7 +17019,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 196.85 148.59 0)
+			(at 191.77 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17030,7 +17030,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 196.85 148.59 0)
+			(at 191.77 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17041,7 +17041,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 196.85 148.59 0)
+			(at 191.77 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17528,10 +17528,6 @@
 			)
 		)
 	)
-	(no_connect
-		(at 111.76 139.7)
-		(uuid "731f844d-2236-42a1-8ef5-b8a1fec9aef9")
-	)
 	(wire
 		(pts
 			(xy 101.6 149.86) (xy 99.06 149.86)
@@ -17542,7 +17538,7 @@
 		)
 		(uuid "8ef5f916-2d55-431e-a2b6-7ad8b0028b31")
 	)
-	(text "AP2112K: θJA 184 °C/W, about 250 mA from 5 V (TA 40 °C, TJ 125 °C)"
+	(text "U1 ≤ 250 mA (184 °C/W, 1.7 V drop, TA 40 °C, TJ 125 °C), within the Nano's 5 V budget"
 		(exclude_from_sim no)
 		(at 219.075 131.064 0)
 		(effects
@@ -17551,6 +17547,93 @@
 			)
 		)
 		(uuid "2fb6ab02-417d-4bbf-9a44-d9e8001766fc")
+	)
+	(wire
+		(pts
+			(xy 111.76 139.7) (xy 114.3 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c56c57ed-c336-49e2-89f6-735ea138968e")
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 114.3 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a3bbe10f-47b0-4e25-ae35-d7176fed9951")
+		(property "Reference" "#PWR052"
+			(at 114.3 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_LDO"
+			(at 114.3 136.144 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 114.3 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f09d7540-361d-4384-9728-d3d96520b1e7")
+		)
+		(instances
+			(project "nano_shield"
+				(path "/2320dddc-0d7f-48b3-960d-10e5c83b6afd"
+					(reference "#PWR052")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(sheet_instances
 		(path "/"
