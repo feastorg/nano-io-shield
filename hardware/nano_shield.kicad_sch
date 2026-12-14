@@ -6510,7 +6510,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 134.62) (xy 40.64 137.16)
+			(xy 40.64 133.35) (xy 40.64 137.16)
 		)
 		(stroke
 			(width 0)
@@ -9039,7 +9039,7 @@
 		(uuid "0b825cc7-c046-4ec0-81da-949b32905831")
 	)
 	(label "VSP_IN"
-		(at 40.64 134.62 0)
+		(at 40.64 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10599,7 +10599,7 @@
 			)
 		)
 		(property "Value" "100n 50V X7R"
-			(at 93.98 52.07 0)
+			(at 93.98 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13989,7 +13989,7 @@
 		(dnp no)
 		(uuid "8281ab68-c998-4d7e-af95-73d34b2b4935")
 		(property "Reference" "C6"
-			(at 140.716 175.26 90)
+			(at 141.097 166.751 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14000,14 +14000,13 @@
 			)
 		)
 		(property "Value" "100n 50V X7R"
-			(at 141.732 173.482 90)
+			(at 130.556 172.72 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -14658,7 +14657,7 @@
 			)
 		)
 		(property "Value" "100n 50V X7R"
-			(at 82.55 49.53 0)
+			(at 82.55 33.655 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15121,7 +15120,7 @@
 			)
 		)
 		(property "Value" "100n 50V X7R"
-			(at 52.07 152.4 0)
+			(at 52.07 135.255 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
