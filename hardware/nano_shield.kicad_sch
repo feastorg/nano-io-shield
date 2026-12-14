@@ -4597,16 +4597,6 @@
 		)
 		(uuid "cf70d9a2-03bb-42ce-acdf-b518dca2991d")
 	)
-	(text "Optional weak pull-down \nto preventspurious resets \nif left floating."
-		(exclude_from_sim no)
-		(at 115.824 177.038 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-		)
-		(uuid "d09f9600-0d05-47cc-a611-a6f47f40b82c")
-	)
 	(text "I2C Expansion Header"
 		(exclude_from_sim no)
 		(at 153.924 128.778 0)
@@ -4874,12 +4864,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8a776116-da5f-45ac-8b93-6cd1bdd161ce")
-	)
-	(junction
-		(at 128.27 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8c47cb0f-3939-42e0-8b31-7ac090aa18ae")
 	)
 	(junction
 		(at 163.83 90.17)
@@ -5404,16 +5388,6 @@
 			(type default)
 		)
 		(uuid "174ed8dd-ea59-4753-9f64-a21f31921a2e")
-	)
-	(wire
-		(pts
-			(xy 128.27 180.34) (xy 128.27 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "176a87f2-d524-4ce5-ab6a-af307cb3834d")
 	)
 	(wire
 		(pts
@@ -7264,16 +7238,6 @@
 			(type default)
 		)
 		(uuid "b67b8ce3-b6e0-471b-8709-a0040a73183f")
-	)
-	(wire
-		(pts
-			(xy 128.27 165.1) (xy 128.27 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b75768a1-02d7-45e8-a18a-1baecfe79dc2")
 	)
 	(wire
 		(pts
@@ -13390,83 +13354,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 128.27 184.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a2949545-abe6-4586-871d-2a8d001e7bcf")
-		(property "Reference" "#PWR032"
-			(at 128.27 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 128.27 187.706 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 128.27 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 128.27 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 128.27 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d7a689e6-90af-48d0-aaf8-ba07bca6d5d9")
-		)
-		(instances
-			(project "nano_shield"
-				(path "/2320dddc-0d7f-48b3-960d-10e5c83b6afd"
-					(reference "#PWR032")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 82.55 41.91 0)
 		(unit 1)
@@ -16354,85 +16241,6 @@
 			(project "nano_shield"
 				(path "/2320dddc-0d7f-48b3-960d-10e5c83b6afd"
 					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 128.27 176.53 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ffeed304-2002-4f4d-ae80-3b3e68ca5b91")
-		(property "Reference" "R2"
-			(at 124.968 175.514 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 124.968 177.546 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 130.048 176.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 128.27 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 128.27 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fc4e06c6-84b5-40d3-9e3c-a65813ca557a")
-		)
-		(pin "2"
-			(uuid "a64274d6-e413-4729-b28e-89fb0b9e8771")
-		)
-		(instances
-			(project "nano_shield"
-				(path "/2320dddc-0d7f-48b3-960d-10e5c83b6afd"
-					(reference "R2")
 					(unit 1)
 				)
 			)
