@@ -1,11 +1,11 @@
 (version 1)
 
 # The Nano (A1) plugs into 2.54 mm female sockets about 8.5 mm tall, so the
-# 3.3 V regulator and its capacitors, and the servo rail's 6.2 mm tall bulk
-# capacitor C11, sit under its body. Its courtyard covers the whole module
-# outline; allow overlap with these four parts only.
+# 3.3 V regulator and its capacitors, the servo rail's 6.2 mm tall bulk
+# capacitor C11 and the reset resistor R1 sit under its body. Its courtyard
+# covers the whole module outline; allow overlap with these five parts only.
 (rule "Parts under the socketed Nano"
-	(condition "(A.Reference == 'A1' && (B.Reference == 'U1' || B.Reference == 'C9' || B.Reference == 'C10' || B.Reference == 'C11')) || (B.Reference == 'A1' && (A.Reference == 'U1' || A.Reference == 'C9' || A.Reference == 'C10' || A.Reference == 'C11'))")
+	(condition "(A.Reference == 'A1' && (B.Reference == 'U1' || B.Reference == 'C9' || B.Reference == 'C10' || B.Reference == 'C11' || B.Reference == 'R1')) || (B.Reference == 'A1' && (A.Reference == 'U1' || A.Reference == 'C9' || A.Reference == 'C10' || A.Reference == 'C11' || A.Reference == 'R1'))")
 	(constraint courtyard_clearance (min -50mm)))
 
 # The headers and sockets sit on 2.54 mm-based grids: the breakout blocks
