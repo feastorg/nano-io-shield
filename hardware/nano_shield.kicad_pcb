@@ -16655,6 +16655,19 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "SERVO  PWR"
+		(at 100.5 68.2 0)
+		(layer "F.SilkS")
+		(uuid "4e16d54e-2fbe-42f9-8fa2-88bc3b69eea9")
+		(effects
+			(font
+				(size 1 0.8)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left)
+		)
+	)
 	(gr_text "EXT"
 		(at 107.95 54.52 0)
 		(layer "F.SilkS")
@@ -16679,6 +16692,30 @@
 			)
 		)
 	)
+	(gr_text "+"
+		(at 108.45 61.75 0)
+		(layer "F.SilkS")
+		(uuid "66a86464-4e5a-4ad1-9754-53b6d1048fed")
+		(effects
+			(font
+				(size 1 0.8)
+				(thickness 0.2)
+				(bold yes)
+			)
+		)
+	)
+	(gr_text "-"
+		(at 108.45 64.55 0)
+		(layer "F.SilkS")
+		(uuid "7a25a365-349d-4d97-9d8e-5531ef7b434f")
+		(effects
+			(font
+				(size 1 0.8)
+				(thickness 0.2)
+				(bold yes)
+			)
+		)
+	)
 	(gr_text "5V <-> 3V3"
 		(at 145.2 75.81 90)
 		(layer "F.SilkS")
@@ -16690,19 +16727,6 @@
 				(bold yes)
 			)
 			(justify left bottom)
-		)
-	)
-	(gr_text "SERVO  PWR"
-		(at 107.55 64.6 270)
-		(layer "F.SilkS")
-		(uuid "4e16d54e-2fbe-42f9-8fa2-88bc3b69eea9")
-		(effects
-			(font
-				(size 1 0.8)
-				(thickness 0.2)
-				(bold yes)
-			)
-			(justify bottom)
 		)
 	)
 	(gr_text "Cameron Brooks 2025"
