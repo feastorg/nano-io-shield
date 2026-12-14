@@ -4497,7 +4497,7 @@
 		)
 		(uuid "44ea6a72-81a7-400b-91e4-f1367c7d0a80")
 	)
-	(text "Protects against damage if IO8 is \ndriven high while RESET is low."
+	(text "Protects against damage if UART_IO2 is \ndriven high while RESET is low."
 		(exclude_from_sim no)
 		(at 117.602 168.148 0)
 		(effects
@@ -5741,16 +5741,6 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 165.1) (xy 137.16 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30d38996-b4bd-46e6-ae14-77fd003d858a")
-	)
-	(wire
-		(pts
 			(xy 40.64 134.62) (xy 40.64 137.16)
 		)
 		(stroke
@@ -6691,7 +6681,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 165.1) (xy 128.27 165.1)
+			(xy 120.65 165.1) (xy 137.16 165.1)
 		)
 		(stroke
 			(width 0)
