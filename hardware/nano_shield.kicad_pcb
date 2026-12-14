@@ -16662,7 +16662,7 @@
 		(effects
 			(font
 				(size 1 0.8)
-				(thickness 0.2)
+				(thickness 0.15)
 				(bold yes)
 			)
 			(justify left)
