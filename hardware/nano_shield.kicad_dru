@@ -13,7 +13,7 @@
 # allow that between headers of the same block only.
 (rule "Breakout header rows at 2.54 mm"
 	(condition "((A.Reference == 'J1' || A.Reference == 'J2' || A.Reference == 'J3' || A.Reference == 'J4' || A.Reference == 'J8' || A.Reference == 'J9' || A.Reference == 'J10' || A.Reference == 'J11' || A.Reference == 'J14' || A.Reference == 'J15' || A.Reference == 'J16' || A.Reference == 'J17') && (B.Reference == 'J1' || B.Reference == 'J2' || B.Reference == 'J3' || B.Reference == 'J4' || B.Reference == 'J8' || B.Reference == 'J9' || B.Reference == 'J10' || B.Reference == 'J11' || B.Reference == 'J14' || B.Reference == 'J15' || B.Reference == 'J16' || B.Reference == 'J17')) || ((A.Reference == 'J27' || A.Reference == 'J28' || A.Reference == 'J31' || A.Reference == 'J32' || A.Reference == 'J35' || A.Reference == 'J36') && (B.Reference == 'J27' || B.Reference == 'J28' || B.Reference == 'J31' || B.Reference == 'J32' || B.Reference == 'J35' || B.Reference == 'J36')) || ((A.Reference == 'J21' || A.Reference == 'J24' || A.Reference == 'J30' || A.Reference == 'J34') && (B.Reference == 'J21' || B.Reference == 'J24' || B.Reference == 'J30' || B.Reference == 'J34'))")
-	(constraint courtyard_clearance (min -0.5mm)))
+	(constraint courtyard_clearance (min -0.35mm)))
 
 # Their silkscreen outlines meet the same way: the end and pin-1 strokes of
 # one row run 0.22 mm into the next row's.
