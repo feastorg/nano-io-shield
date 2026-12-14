@@ -14,7 +14,11 @@ barrel-jack and screw-terminal power input, and a separate servo supply. 68 × 5
 ## Building and using
 
 - **The Nano must sit in sockets.** U1 (3.3 V regulator), C9 and C10 are under it. Solder them
-  before the two 1×15 female sockets for A1.
+  before the two 1×15 female sockets for A1. Solder Q1 before J7 and C3, which leave little room
+  beside it.
+- **VIN, J7 or J33:** the barrel jack or the screw terminal, 7–12 V, one at a time: they are joined
+  ahead of Q1, which protects the board from a reversed input on either, but not one supply from
+  the other.
 - **Servo rail source, J37:** shunt on 1-2 (5V) runs the servos from the Nano's 5 V; on 2-3 (EXT),
   from the servo supply on J5.
 - **Module VCC, SW2:** slide toward "5V" for 5 V; toward "3V3" for 3.3 V from U1, about 250 mA at
