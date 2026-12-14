@@ -9252,7 +9252,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+3V3_LDO")
 			(pinfunction "C")
-			(pintype "passive+no_connect")
+			(pintype "passive")
 			(uuid "9366ffca-f3dc-4cf9-84a1-590f2705cc3a")
 		)
 		(pad "4" smd rect
@@ -9279,7 +9279,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+3V3_LDO")
 			(pinfunction "C")
-			(pintype "passive+no_connect")
+			(pintype "passive")
 			(uuid "983dfedd-7c82-4618-addf-32a32e5df175")
 		)
 		(embedded_fonts no)

@@ -12712,7 +12712,7 @@
 			)
 		)
 		(property "Value" "SW_Slide_DPDT"
-			(at 106.68 134.62 0)
+			(at 106.68 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
