@@ -74,7 +74,7 @@ packs them as `nano-io-shield-r1-jlc.zip`. To order:
 The pre-fab checklist is in bread-infra's
 [jlc-ordering.md](https://github.com/feastorg/bread-infra/blob/main/docs/jlc-ordering.md#pre-fab-checklist).
 
-- [ ] Pre-fab checklist passed on commit <sha>, <YYYY-MM-DD>
+- [x] Pre-fab checklist passed on commit 136957c, 2026-12-15
 - On the board files as merged by PR #19, 2026-12-15: checks 2, 3 and 5 to 7 (BOM, DRC and
   ERC, footprints, silkscreen, open issues) passed; check 4 (case and outline) does not apply,
   since a Grain has no case format.
@@ -84,10 +84,9 @@ The pre-fab checklist is in bread-infra's
   v1.21.2) is green, and its order sheet starts `Ready to order`, stamped
   `github.com/feastorg/nano-io-shield r1 136957c`, with the Gerber zip the board alone, ordered
   as "Single PCB".
-- Check 8 waits for the owner's sign-off on the renders on the board's site:
-  [board top](https://feastorg.github.io/nano-io-shield/renders/board_top.png) and
-  [board bottom](https://feastorg.github.io/nano-io-shield/renders/board_bottom.png).
-  Once it is signed off, the line above takes commit 136957c and the date.
+- Check 8 passed on 2026-12-15: the owner signed off the renders of main's build at 136957c on
+  the board's site, [board top](https://feastorg.github.io/nano-io-shield/renders/board_top.png)
+  and [board bottom](https://feastorg.github.io/nano-io-shield/renders/board_bottom.png).
 
 ## Development
 
