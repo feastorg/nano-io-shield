@@ -10663,6 +10663,17 @@
 				)
 			)
 		)
+		(property "LCSC" "hand"
+			(at 93.98 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "893d14bb-83a5-4027-af2f-98b7a8718869")
 		)
@@ -12041,6 +12052,17 @@
 				)
 			)
 		)
+		(property "LCSC" "hand"
+			(at 171.45 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "189e4a05-d7f9-4fba-a364-5c3448606a18")
 		)
@@ -12442,6 +12464,17 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
+			(at 40.64 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
 			(at 40.64 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -13847,6 +13880,17 @@
 				)
 			)
 		)
+		(property "LCSC" "hand"
+			(at 121.92 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1aef6302-91d8-4078-a1b1-88b05b204821")
 		)
@@ -14054,6 +14098,17 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
+			(at 139.7 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
 			(at 139.7 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -14721,6 +14776,17 @@
 				)
 			)
 		)
+		(property "LCSC" "hand"
+			(at 82.55 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "08f028c7-4718-480a-9b11-d30546278752")
 		)
@@ -15174,6 +15240,17 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
+			(at 52.07 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
 			(at 52.07 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -16126,6 +16203,17 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
+			(at 158.75 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
 			(at 158.75 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -17551,6 +17639,17 @@
 				)
 			)
 		)
+		(property "LCSC" "hand"
+			(at 116.84 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e5136182-7332-420a-90b2-2cbb653289ae")
 		)
@@ -17840,6 +17939,17 @@
 				)
 			)
 		)
+		(property "LCSC" "hand"
+			(at 67.31 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ee2e832e-39cc-47df-b30d-7bc2a872653a")
 		)
@@ -17934,6 +18044,17 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
+			(at 62.23 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
 			(at 62.23 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -18278,6 +18399,17 @@
 				)
 			)
 		)
+		(property "LCSC" "hand"
+			(at 229.87 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "93bedbcd-6557-4dab-822c-6a12a23cc4ee")
 		)
@@ -18574,6 +18706,17 @@
 				)
 			)
 		)
+		(property "LCSC" "hand"
+			(at 207.01 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "df6b8a60-9ead-4c6e-a9bd-78fc69100aba")
 		)
@@ -18841,6 +18984,17 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
+			(at 243.84 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
 			(at 243.84 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -19438,6 +19592,17 @@
 			)
 		)
 		(property "Manufacturer" "AOS"
+			(at 59.69 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
 			(at 59.69 38.1 0)
 			(hide yes)
 			(show_name no)
