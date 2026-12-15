@@ -53,8 +53,9 @@ kicad-cli sch export bom --fields "Reference,Value,Footprint,Manufacturer,MPN,QU
 ## Ordering
 
 The shield is a bare PCB: JLC makes the board and places no part. Every SMD part has
-`LCSC` set to `hand` and the through-hole parts have no `LCSC`, so the JLC BOM and CPL are
-empty and the order sheet's "PCB assembly" line reads "none, a bare board".
+`LCSC` set to `hand` and the through-hole parts have no `LCSC`, so bread-infra's pipeline
+treats it as a bare board: the Gerber zip is the board itself, with no panel or rails, and the
+order sheet's "PCB assembly" line reads "none, a bare board".
 
 The Docs Pipeline's `make pcb_fab` writes the order files to `hardware/Generated/JLC/`, in each
 run's `kibot-site` artifact; a release (bread-infra's
@@ -62,13 +63,11 @@ run's `kibot-site` artifact; a release (bread-infra's
 packs them as `nano-io-shield-r1-jlc.zip`. To order:
 
 1. Read `nano-io-shield_JLC_order.md`: it must start `Ready to order`.
-2. Upload `nano-io-shield_JLC_gerbers.zip` and set the form from the order sheet. Leave PCB
-   Assembly off: the sheet's BOM, CPL and "BOM and CPL" lines and its by-hand steps 2 to 5 are
-   for assembled boards, and do not apply here.
-3. The Gerbers are a 1 x 1 panel with 5 mm rails on the two long edges, joined by mouse bites:
-   snap the rails off and sand the stubs before assembly.
-4. Buy the parts from `nano-io-shield_hand_assembly.csv`, plus J38, J39 (the Nano's sockets)
-   and JP1 (J37's shunt), which are not on the board and so only in `just bom`'s list.
+2. Upload `nano-io-shield_JLC_gerbers.zip`, with the delivery format "Single PCB", and set the
+   rest of the form from the order sheet. Leave PCB Assembly off.
+3. Buy the parts from `nano-io-shield_hand_assembly.csv`. It lists every part, the ones on the
+   board and J38, J39 (the Nano's sockets) and JP1 (J37's shunt), which are only in the
+   schematic.
 
 ## Before ordering
 
