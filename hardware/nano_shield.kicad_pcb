@@ -17385,6 +17385,18 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "for Nano-format boards"
+		(at 116.4 79.9 0)
+		(layer "F.SilkS")
+		(uuid "bea958d8-9a6e-468b-8d7f-7489eea534f4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "M3"
 		(at 160.6 104.4 0)
 		(layer "F.SilkS")
@@ -17410,8 +17422,8 @@
 			(justify bottom)
 		)
 	)
-	(gr_text "Arduino Nano\nExpansion Board"
-		(at 118.4 79.8 0)
+	(gr_text "nano-io-shield"
+		(at 116.4 78.1 0)
 		(layer "F.SilkS")
 		(uuid "2fb2ec41-54e0-4bdf-ad42-7690ee777e42")
 		(effects
