@@ -484,6 +484,18 @@
 				)
 			)
 		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f5ce72d-085e-44f2-a651-725fb1f8d958")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/a4a67174-c037-4e1b-9307-c66583895a00")
 		(sheetname "/")
@@ -1276,6 +1288,18 @@
 				)
 			)
 		)
+		(property "LCSC" "hand"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aee7a94b-31d1-4609-8d69-e788200f9f9a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e6642579-9d6f-4352-b52c-5663bf112896")
 		(sheetname "/")
 		(sheetfile "nano_shield.kicad_sch")
@@ -1940,6 +1964,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d447bc43-ad38-4c19-a7a2-bf38229215dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ad8cf75-856c-4853-945f-3cc954caeebc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3466,6 +3502,18 @@
 				)
 			)
 		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c9dc7b3-b1af-4cb2-b741-0b187242dc04")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/ab6a9545-a209-4eae-8d5d-69d75d52ca61")
 		(sheetname "/")
@@ -4062,6 +4110,18 @@
 				)
 			)
 		)
+		(property "LCSC" "hand"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82e3f242-4541-496a-89f7-8717d42e80c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/4db29c56-7f0b-44c2-ac04-449b1d01c02e")
 		(sheetname "/")
@@ -4569,6 +4629,18 @@
 				)
 			)
 		)
+		(property "LCSC" "hand"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d0d6222f-1d67-4a82-9707-8b69d2ea8e45")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/4d0c9763-70e0-4f93-9ecd-e16182312eae")
 		(sheetname "/")
 		(sheetfile "nano_shield.kicad_sch")
@@ -4997,6 +5069,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "27f7f069-a040-45dd-9916-142805d07729")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57544936-f931-400f-9ea5-badcd8f30dd4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7732,6 +7816,18 @@
 				)
 			)
 		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8498b955-6f8d-48e9-95ed-865404ef974d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/52bcdffd-e14e-46d1-a9e8-0fcc9bc67505")
 		(sheetname "/")
@@ -7949,6 +8045,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "98146876-7b92-46e1-b1d5-9092d6e42fd1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a9e7195-5db6-46f5-974e-c39ba3200298")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8185,6 +8293,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "19858921-1ec9-4d4d-9f7e-0134b0cb2190")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fe2a32ff-e46e-446a-b729-e68839006eb1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8568,6 +8688,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a745b457-1d34-4651-ae7f-1dc5a5e0fb33")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1e17c5a-185a-44ae-9da3-5411f1a31c01")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10310,6 +10442,18 @@
 				)
 			)
 		)
+		(property "LCSC" "hand"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b7100ca6-bdcb-4d3b-9aa5-90601682030c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/81794c16-8d2c-490d-ba80-fbd218a19f66")
 		(sheetname "/")
 		(sheetfile "nano_shield.kicad_sch")
@@ -11320,6 +11464,18 @@
 				)
 			)
 		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3bbf9869-38f6-4333-90d9-e32134e891b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/8281ab68-c998-4d7e-af95-73d34b2b4935")
 		(sheetname "/")
@@ -12199,6 +12355,18 @@
 				)
 			)
 		)
+		(property "LCSC" "hand"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc692d43-077b-4121-a2a1-ec5dd001f5b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/30418579-4db0-4031-9739-89eec17972ec")
 		(sheetname "/")
 		(sheetfile "nano_shield.kicad_sch")
@@ -12655,6 +12823,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "610d31c8-64cf-4dd9-b9af-6561877bf1a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c40e07d-c16e-4803-88be-06667a682427")
 			(effects
 				(font
 					(size 1.27 1.27)
