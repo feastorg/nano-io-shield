@@ -79,15 +79,17 @@ The pre-fab checklist is in bread-infra's
 - On the board files as merged by PR #19, 2026-12-15: checks 2, 3 and 5 to 7 (BOM, DRC and
   ERC, footprints, silkscreen, open issues) passed; check 4 (case and outline) does not apply,
   since a Grain has no case format.
-- Check 1 passed on commit 2686167, 2026-12-15: main's Docs Pipeline run 49480334202 is green,
+- Check 6 (silkscreen) passed again on the board files as merged by PR #21, 2026-12-15, which
+  renamed the centre legend and printed the VIN rating once.
+- Check 1 passed on commit 254f4d7, 2026-12-15: main's Docs Pipeline run 49483853853 is green,
   and its order sheet starts `Ready to order`, stamped `github.com/feastorg/nano-io-shield r1
-  2686167`.
+  254f4d7`.
 - Check 8 waits for the owner's sign-off on the renders on the board's site:
   [board top](https://feastorg.github.io/nano-io-shield/renders/board_top.png),
   [board bottom](https://feastorg.github.io/nano-io-shield/renders/board_bottom.png),
   [panel top](https://feastorg.github.io/nano-io-shield/kibot/nano-io-shield_JLC_panel_top.png)
   and [panel bottom](https://feastorg.github.io/nano-io-shield/kibot/nano-io-shield_JLC_panel_bottom.png).
-  Once it is signed off, the line above takes commit 2686167 and the date.
+  Once it is signed off, the line above takes commit 254f4d7 and the date.
 
 ## Development
 
