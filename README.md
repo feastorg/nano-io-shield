@@ -80,13 +80,14 @@ The pre-fab checklist is in bread-infra's
   since a Grain has no case format.
 - Check 6 (silkscreen) passed again on the board files as merged by PR #21, 2026-12-15, which
   renamed the centre legend and printed the VIN rating once.
-- Check 1 waits for main's build of the move to bread-infra v1.21.2: its order sheet must start
-  `Ready to order`, with the Gerber zip the board alone, ordered as "Single PCB", and that
-  build's commit is the one to record.
+- Check 1 passed on commit 136957c, 2026-12-15: main's Docs Pipeline run 49564249992 (bread-infra
+  v1.21.2) is green, and its order sheet starts `Ready to order`, stamped
+  `github.com/feastorg/nano-io-shield r1 136957c`, with the Gerber zip the board alone, ordered
+  as "Single PCB".
 - Check 8 waits for the owner's sign-off on the renders on the board's site:
   [board top](https://feastorg.github.io/nano-io-shield/renders/board_top.png) and
   [board bottom](https://feastorg.github.io/nano-io-shield/renders/board_bottom.png).
-  Once checks 1 and 8 pass, the line above takes check 1's commit and the date.
+  Once it is signed off, the line above takes commit 136957c and the date.
 
 ## Development
 
