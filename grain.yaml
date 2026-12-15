@@ -1,4 +1,4 @@
-grain_schema_version: "1.0"
+grain_schema_version: "1.1"
 
 id: "nano-io-shield"
 name: "Nano IO Shield"
@@ -30,4 +30,4 @@ firmware: null
 
 metadata:
   tags: ["nano", "shield", "breakout"]
-  updated: "2026-12-14"
+  updated: "2026-12-15"
