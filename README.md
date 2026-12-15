@@ -8,7 +8,8 @@ barrel-jack and screw-terminal power input, and a separate servo supply. 68 × 5
 
 ## Status
 
-- Revision: r1, not yet ordered. Built as a bare PCB and hand-assembled.
+- Revision: r1, not yet ordered. Ordered from JLC as a bare PCB, with no JLC assembly, and
+  hand-assembled.
 - Known issues: [open issues](https://github.com/feastorg/nano-io-shield/issues).
 
 ## Building and using
@@ -49,9 +50,29 @@ kicad-cli sch export bom --fields "Reference,Value,Footprint,Manufacturer,MPN,QU
   --ref-range-delimiter "" -o build/bom.csv hardware/nano_shield.kicad_sch
 ```
 
+## Ordering
+
+The shield is a bare PCB: JLC makes the board and places no part. Every SMD part has
+`LCSC` set to `hand` and the through-hole parts have no `LCSC`, so the JLC BOM and CPL are
+empty and the order sheet's "PCB assembly" line reads "none, a bare board".
+
+The Docs Pipeline's `make pcb_fab` writes the order files to `hardware/Generated/JLC/`, in each
+run's `kibot-site` artifact; a release (bread-infra's
+[Releasing a board](https://github.com/feastorg/bread-infra/blob/main/docs/jlc-ordering.md#releasing-a-board))
+packs them as `nano-io-shield-r1-jlc.zip`. To order:
+
+1. Read `nano-io-shield_JLC_order.md`: it must start `Ready to order`.
+2. Upload `nano-io-shield_JLC_gerbers.zip` and set the form from the order sheet. Leave PCB
+   Assembly off: the sheet's BOM, CPL and "BOM and CPL" lines and its by-hand steps 2 to 5 are
+   for assembled boards, and do not apply here.
+3. The Gerbers are a 1 x 1 panel with 5 mm rails on the two long edges, joined by mouse bites:
+   snap the rails off and sand the stubs before assembly.
+4. Buy the parts from `nano-io-shield_hand_assembly.csv`, plus J38, J39 (the Nano's sockets)
+   and JP1 (J37's shunt), which are not on the board and so only in `just bom`'s list.
+
 ## Before ordering
 
-The pre-fab checklist and how to order from JLC are in bread-infra's
+The pre-fab checklist is in bread-infra's
 [jlc-ordering.md](https://github.com/feastorg/bread-infra/blob/main/docs/jlc-ordering.md#pre-fab-checklist).
 
 - [ ] Pre-fab checklist passed on commit <sha>, <YYYY-MM-DD>
@@ -59,6 +80,8 @@ The pre-fab checklist and how to order from JLC are in bread-infra's
 ## Development
 
 `just check` runs ERC and DRC (with schematic parity) on the board and fails on any error.
+On every pull request the Docs Pipeline runs bread-infra's manifest and board validators, KiBot's
+ERC, DRC and fabrication outputs, and the `ok` gate over them.
 
 A1 uses the fleet's Nano footprint from KiCad-Master-Lib: point `${KICAD_MASTER_LIB}` at a
 [feastorg/KiCad-Master-Lib](https://github.com/feastorg/KiCad-Master-Lib) checkout, or ERC and DRC
