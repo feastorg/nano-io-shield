@@ -76,10 +76,11 @@ The pre-fab checklist is in bread-infra's
 [jlc-ordering.md](https://github.com/feastorg/bread-infra/blob/main/docs/jlc-ordering.md#pre-fab-checklist).
 
 - [ ] Pre-fab checklist passed on commit <sha>, <YYYY-MM-DD>
-- Checks 2 to 7 (BOM, DRC and ERC, case and outline, footprints, silkscreen, open issues)
-  passed on commit b0c1144 ("feat(bom): mark the 15 smd parts for hand assembly", PR #19),
-  2026-12-15; check 4 does not apply, since a Grain has no case format. Check 1 waits for
-  main's build of the merge to read `Ready to order`, and check 8 for the renders' sign-off.
+- On the board files as merged by PR #19, 2026-12-15: checks 2, 3 and 5 to 7 (BOM, DRC and
+  ERC, footprints, silkscreen, open issues) passed; check 4 (case and outline) does not apply,
+  since a Grain has no case format. Check 1 waits for main's build of the merge to read
+  `Ready to order`, which gives the commit for the line above, and check 8 for the renders'
+  sign-off.
 
 ## Development
 
