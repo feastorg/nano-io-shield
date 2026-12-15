@@ -16447,130 +16447,6 @@
 		)
 		(embedded_fonts no)
 	)
-	(gr_rect
-		(start 107.05 99.675)
-		(end 108.45 101.2)
-		(stroke
-			(width 0.04)
-			(type dash)
-		)
-		(fill no)
-		(layer "F.SilkS")
-		(uuid "3b635616-65fd-4d60-8c66-b2699d51c70e")
-	)
-	(gr_rect
-		(start 107.05 99.675)
-		(end 114.55 101.225)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(fill no)
-		(layer "F.SilkS")
-		(uuid "4bd04380-2672-482f-9cde-bd36e1e7051d")
-	)
-	(gr_rect
-		(start 107.05 101.375)
-		(end 114.55 103.45)
-		(stroke
-			(width 0.04)
-			(type dash)
-		)
-		(fill no)
-		(layer "F.SilkS")
-		(uuid "bd683650-6d0d-46aa-a1b2-6c881eac99ff")
-	)
-	(gr_rect
-		(start 107.05 101.4)
-		(end 114.55 104.85)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(fill no)
-		(layer "F.SilkS")
-		(uuid "aaf4507f-5192-462c-90b7-1a6a91714412")
-	)
-	(gr_line
-		(start 107.25 100.325)
-		(end 107.75 99.825)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "c5ba4598-ea61-42ad-afbd-b9351fc9a890")
-	)
-	(gr_line
-		(start 107.45 104.15)
-		(end 114.15 104.15)
-		(stroke
-			(width 0.15)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "3fbc0373-55cf-4701-af96-76e07d425129")
-	)
-	(gr_line
-		(start 107.75 99.825)
-		(end 107.25 100.325)
-		(stroke
-			(width 0.15)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "03dd40d4-5477-4bdb-9a26-6fb55ffbfebc")
-	)
-	(gr_line
-		(start 107.75 99.825)
-		(end 108.25 100.325)
-		(stroke
-			(width 0.15)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "c2029853-95f0-45ea-951c-48c1459af26a")
-	)
-	(gr_line
-		(start 107.75 101.05)
-		(end 107.75 99.825)
-		(stroke
-			(width 0.15)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "23ccfd14-e671-4539-9989-c3aa716692df")
-	)
-	(gr_line
-		(start 113.65 103.65)
-		(end 114.15 104.15)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "F.SilkS")
-		(uuid "71ab9626-87cf-4b60-943f-df23c9df5aa8")
-	)
-	(gr_line
-		(start 114.15 104.15)
-		(end 113.65 103.65)
-		(stroke
-			(width 0.15)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "14e210e7-1d08-4ef8-a864-db1ca9a97045")
-	)
-	(gr_line
-		(start 114.15 104.15)
-		(end 113.65 104.65)
-		(stroke
-			(width 0.15)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "a6bd126e-391a-4173-861d-9febaeff11b9")
-	)
 	(gr_line
 		(start 153.15 103.75)
 		(end 153.65 103.25)
@@ -17362,21 +17238,9 @@
 		)
 	)
 	(gr_text "7-12V"
-		(at 107.4 102.9 0)
+		(at 108.8 101.2 0)
 		(layer "F.SilkS")
 		(uuid "95bd38eb-e850-41e9-be95-308746c66f75")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "7-12V"
-		(at 108.7 100.95 0)
-		(layer "F.SilkS")
-		(uuid "388248d5-4269-446d-878c-12314849a8ac")
 		(effects
 			(font
 				(size 1 1)
