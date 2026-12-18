@@ -26,6 +26,14 @@
 	(condition "((A.memberOfFootprint('J1') || A.memberOfFootprint('J2') || A.memberOfFootprint('J3') || A.memberOfFootprint('J4') || A.memberOfFootprint('J8') || A.memberOfFootprint('J9') || A.memberOfFootprint('J10') || A.memberOfFootprint('J11') || A.memberOfFootprint('J14') || A.memberOfFootprint('J15') || A.memberOfFootprint('J16') || A.memberOfFootprint('J17')) && (B.memberOfFootprint('J1') || B.memberOfFootprint('J2') || B.memberOfFootprint('J3') || B.memberOfFootprint('J4') || B.memberOfFootprint('J8') || B.memberOfFootprint('J9') || B.memberOfFootprint('J10') || B.memberOfFootprint('J11') || B.memberOfFootprint('J14') || B.memberOfFootprint('J15') || B.memberOfFootprint('J16') || B.memberOfFootprint('J17'))) || ((A.memberOfFootprint('J27') || A.memberOfFootprint('J28') || A.memberOfFootprint('J31') || A.memberOfFootprint('J32') || A.memberOfFootprint('J35') || A.memberOfFootprint('J36')) && (B.memberOfFootprint('J27') || B.memberOfFootprint('J28') || B.memberOfFootprint('J31') || B.memberOfFootprint('J32') || B.memberOfFootprint('J35') || B.memberOfFootprint('J36'))) || ((A.memberOfFootprint('J21') || A.memberOfFootprint('J24') || A.memberOfFootprint('J30') || A.memberOfFootprint('J34')) && (B.memberOfFootprint('J21') || B.memberOfFootprint('J24') || B.memberOfFootprint('J30') || B.memberOfFootprint('J34')))")
 	(constraint silk_clearance (min -0.5mm)))
 
+# The SPI cluster's 1x2 headers J6, J13 and J19 sit on the 1x8 sockets'
+# 2.83 mm column pitch, in line with J12, J18 and J20, so the facing strokes
+# of their outlines overlap by 0.05 mm.
+(rule "SPI 1x2 header outlines at 2.83 mm"
+	(layer "F.SilkS")
+	(condition "(A.memberOfFootprint('J6') || A.memberOfFootprint('J13') || A.memberOfFootprint('J19')) && (B.memberOfFootprint('J6') || B.memberOfFootprint('J13') || B.memberOfFootprint('J19'))")
+	(constraint silk_clearance (min -0.5mm)))
+
 # C11 sits under the Nano's USB end. The module's "USB" outline crosses C11's
 # body outline; both are covered by the fitted Nano.
 (rule "C11 under the Nano's USB marking"
