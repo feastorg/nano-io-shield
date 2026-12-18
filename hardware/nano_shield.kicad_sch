@@ -4959,7 +4959,7 @@
 	)
 	(rectangle
 		(start 22.86 106.68)
-		(end 66.04 119.38)
+		(end 85.09 119.38)
 		(stroke
 			(width 0)
 			(type default)
@@ -5170,7 +5170,7 @@
 		)
 		(uuid "28ab0abd-1e43-4384-acdc-a3be484d8f66")
 	)
-	(text "D3 D4 D5 D6"
+	(text "D4 D5 D6 D7"
 		(exclude_from_sim no)
 		(at 44.45 88.646 0)
 		(effects
@@ -5214,7 +5214,7 @@
 		)
 		(uuid "3ea2fa01-10a3-4c1b-bfdf-a419bf372c9f")
 	)
-	(text "D12 D13 3V3 AREF"
+	(text "D12 D13 AREF 3V3"
 		(exclude_from_sim no)
 		(at 44.704 121.92 0)
 		(effects
@@ -5238,7 +5238,7 @@
 	)
 	(text "Protects against damage if UART_IO2 is \ndriven high while RESET is low."
 		(exclude_from_sim no)
-		(at 117.602 168.148 0)
+		(at 119.38 168.148 0)
 		(effects
 			(font
 				(size 0.762 0.762)
@@ -5639,12 +5639,6 @@
 		(uuid "a387b915-72d4-4138-b7d2-044b7c3dff66")
 	)
 	(junction
-		(at 102.87 35.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a523c878-93b2-4c31-a248-dc6d0967e859")
-	)
-	(junction
 		(at 161.29 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5789,12 +5783,32 @@
 		(uuid "fe9fcef2-4cd0-4514-8989-8d49c87c9826")
 	)
 	(no_connect
-		(at 147.32 180.34)
+		(at 157.48 180.34)
 		(uuid "1d902c70-2e8e-4ad6-8b32-2ab58b365f22")
 	)
 	(no_connect
 		(at 118.11 74.93)
 		(uuid "f9b0e67b-acf9-4d13-9d29-f1663494afbb")
+	)
+	(wire
+		(pts
+			(xy 93.98 35.56) (xy 97.79 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fa22b27-0a89-46f4-a67c-d44ef6e9ab5a")
+	)
+	(wire
+		(pts
+			(xy 146.05 35.56) (xy 151.13 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40e308d1-34e6-4eb6-89be-d3cf337432f3")
 	)
 	(wire
 		(pts
@@ -5870,7 +5884,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 22.86) (xy 102.87 35.56)
+			(xy 102.87 22.86) (xy 102.87 57.15)
 		)
 		(stroke
 			(width 0)
@@ -6340,7 +6354,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 76.2) (xy 158.75 76.2)
+			(xy 165.1 76.2) (xy 162.56 76.2)
 		)
 		(stroke
 			(width 0)
@@ -6480,7 +6494,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 66.04) (xy 171.45 66.04)
+			(xy 165.1 66.04) (xy 167.64 66.04)
 		)
 		(stroke
 			(width 0)
@@ -6617,16 +6631,6 @@
 			(type default)
 		)
 		(uuid "3820ea81-f4b5-4801-8297-0876e716e19b")
-	)
-	(wire
-		(pts
-			(xy 102.87 35.56) (xy 151.13 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3962a466-46b9-4717-bee1-531ca5dfa3e6")
 	)
 	(wire
 		(pts
@@ -7150,7 +7154,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 76.2) (xy 165.1 76.2)
+			(xy 167.64 76.2) (xy 165.1 76.2)
 		)
 		(stroke
 			(width 0)
@@ -7170,7 +7174,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 66.04) (xy 158.75 67.31)
+			(xy 162.56 66.04) (xy 162.56 67.31)
 		)
 		(stroke
 			(width 0)
@@ -7770,16 +7774,6 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 35.56) (xy 102.87 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a778c45b-5dc5-4e3d-b48f-8e1d38b410c0")
-	)
-	(wire
-		(pts
 			(xy 146.05 140.97) (xy 144.78 140.97)
 		)
 		(stroke
@@ -7940,16 +7934,6 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 180.34) (xy 157.48 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3848855-f6c2-4c9c-9e65-3668e1842917")
-	)
-	(wire
-		(pts
 			(xy 82.55 46.99) (xy 67.31 46.99)
 		)
 		(stroke
@@ -7980,7 +7964,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 74.93) (xy 171.45 76.2)
+			(xy 167.64 74.93) (xy 167.64 76.2)
 		)
 		(stroke
 			(width 0)
@@ -8110,7 +8094,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 66.04) (xy 165.1 66.04)
+			(xy 162.56 66.04) (xy 165.1 66.04)
 		)
 		(stroke
 			(width 0)
@@ -8280,7 +8264,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 74.93) (xy 158.75 76.2)
+			(xy 162.56 74.93) (xy 162.56 76.2)
 		)
 		(stroke
 			(width 0)
@@ -8620,7 +8604,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 66.04) (xy 171.45 67.31)
+			(xy 167.64 66.04) (xy 167.64 67.31)
 		)
 		(stroke
 			(width 0)
@@ -8727,16 +8711,6 @@
 			(type default)
 		)
 		(uuid "ebd77db3-8256-4b09-b6d8-f32b6f6d6e44")
-	)
-	(wire
-		(pts
-			(xy 93.98 35.56) (xy 102.87 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ebf4209b-bfe5-45c3-8e38-e9874881d40a")
 	)
 	(wire
 		(pts
@@ -9489,12 +9463,12 @@
 		(uuid "c7851948-b954-40a4-87d0-5ef9cf377e34")
 	)
 	(label "CTS"
-		(at 147.32 180.34 0)
+		(at 157.48 180.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "ccfc582d-ba0b-48cf-9509-14183f3f7860")
 	)
@@ -11966,7 +11940,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 171.45 71.12 0)
+		(at 167.64 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11976,7 +11950,7 @@
 		(dnp no)
 		(uuid "4db29c56-7f0b-44c2-ac04-449b1d01c02e")
 		(property "Reference" "C8"
-			(at 174.498 69.85 0)
+			(at 170.688 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11987,7 +11961,7 @@
 			)
 		)
 		(property "Value" "100n 50V X7R"
-			(at 174.498 72.39 0)
+			(at 170.688 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11998,7 +11972,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 172.4152 74.93 0)
+			(at 168.605 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12009,7 +11983,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 71.12 0)
+			(at 167.64 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12020,7 +11994,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 171.45 71.12 0)
+			(at 167.64 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12031,7 +12005,7 @@
 			)
 		)
 		(property "MPN" "CC0805KRX7R9BB104"
-			(at 171.45 71.12 0)
+			(at 167.64 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12042,7 +12016,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 171.45 71.12 0)
+			(at 167.64 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12053,7 +12027,7 @@
 			)
 		)
 		(property "LCSC" "hand"
-			(at 171.45 71.12 0)
+			(at 167.64 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16126,7 +16100,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 158.75 71.12 0)
+		(at 162.56 71.12 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -16137,7 +16111,7 @@
 		(dnp no)
 		(uuid "c0b3743e-4f5e-478f-81db-248a0118d151")
 		(property "Reference" "C7"
-			(at 155.702 69.85 0)
+			(at 159.512 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16148,7 +16122,7 @@
 			)
 		)
 		(property "Value" "100n 50V X7R"
-			(at 155.702 72.39 0)
+			(at 159.512 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16159,7 +16133,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 157.7848 74.93 0)
+			(at 161.595 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16170,7 +16144,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 71.12 0)
+			(at 162.56 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16181,7 +16155,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 158.75 71.12 0)
+			(at 162.56 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16192,7 +16166,7 @@
 			)
 		)
 		(property "MPN" "CC0805KRX7R9BB104"
-			(at 158.75 71.12 0)
+			(at 162.56 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16203,7 +16177,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 158.75 71.12 0)
+			(at 162.56 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16214,7 +16188,7 @@
 			)
 		)
 		(property "LCSC" "hand"
-			(at 158.75 71.12 0)
+			(at 162.56 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17135,6 +17109,160 @@
 			(project "nano_shield"
 				(path "/2320dddc-0d7f-48b3-960d-10e5c83b6afd"
 					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+		(symbol
+		(lib_id "power:+VDC")
+		(at 97.79 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6651da76-56f7-45e9-8466-d29cb72b49ad")
+		(property "Reference" "#PWR053"
+			(at 97.79 38.10 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VIN"
+			(at 97.79 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+VDC\""
+			(at 97.79 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41d6a9b1-5826-424f-bb62-1fb92f9139ff")
+		)
+		(instances
+			(project "nano_shield"
+				(path "/2320dddc-0d7f-48b3-960d-10e5c83b6afd"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+		(symbol
+		(lib_id "power:+VDC")
+		(at 146.05 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "305329e7-0a99-4a28-a1d7-d11858b0f6fe")
+		(property "Reference" "#PWR054"
+			(at 146.05 38.10 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VIN"
+			(at 146.05 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 146.05 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+VDC\""
+			(at 146.05 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5763f6f2-a931-454e-ac35-9d023ca0449b")
+		)
+		(instances
+			(project "nano_shield"
+				(path "/2320dddc-0d7f-48b3-960d-10e5c83b6afd"
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
