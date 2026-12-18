@@ -29,10 +29,14 @@ barrel-jack and screw-terminal power input, and a separate servo supply. 68 × 5
   protection, so check the polarity before connecting. The rail's 0.8 mm tracks and 2.54 mm
   headers carry about 2-3 A in total across all servo outputs.
 - **Servo rail source, J37:** shunt on 1-2 (5V) runs the servos from the Nano's 5 V; on 2-3 (EXT),
-  from the servo supply on J5.
+  from the servo supply on J5. On 1-2 the servos share the Nano's 5 V: from USB about 500 mA,
+  less what the Nano, U1 and the modules draw, which one servo's stall current can exceed. Run
+  servos from J5, with the shunt on 2-3.
 - **Module VCC, SW2:** slide toward "5V" for 5 V; toward "3V3" for 3.3 V from U1, about 250 mA at
-  most, and within what the Nano's 5 V supply can give. The module sockets' data lines stay at the
-  Nano's 5 V logic in both positions.
+  most, and within what the Nano's 5 V supply can give. SW2 (C&K JS202011JCQN) carries the whole
+  module rail in both positions, and its contacts are rated 0.3 A at 6 V DC (C&K JS Series
+  datasheet, revised 01/14/26): keep the modules' total on VCC under 0.3 A, at 5 V or 3.3 V. The
+  module sockets' data lines stay at the Nano's 5 V logic in both positions.
 - **J29 (FTDI):** FTDI-adapter order, the adapter's GND on pin 1; its TXD drives the Nano's RX and
   its DTR resets the Nano for uploads. J29 is a female socket, like the adapter's end, so use a
   male-male header or jumper wires. Leave the adapter's VCC unconnected: J29's VCC is the module
@@ -74,7 +78,10 @@ packs them as `nano-io-shield-r1-jlc.zip`. To order:
 The pre-fab checklist is in bread-infra's
 [jlc-ordering.md](https://github.com/feastorg/bread-infra/blob/main/docs/jlc-ordering.md#pre-fab-checklist).
 
-- [x] Pre-fab checklist passed on commit 136957c, 2026-12-15
+- [ ] Pre-fab checklist: open again. The pre-order review's fixes (J5 and J33 turned to face off
+  the board, the copper and silk cleanup, the D8/CS3 net name and J22's shunt) supersede the board
+  files checked at 136957c. Checks 1 and 6 wait for main's green build of them; the box is ticked
+  again then.
 - On the board files as merged by PR #19, 2026-12-15: checks 2, 3 and 5 to 7 (BOM, DRC and
   ERC, footprints, silkscreen, open issues) passed; check 4 (case and outline) does not apply,
   since a Grain has no case format.
