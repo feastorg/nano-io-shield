@@ -25,7 +25,7 @@ barrel-jack and screw-terminal power input, and a separate servo supply. 68 × 5
   reversed input on either, but not one supply from the other. J25 ("VIN") and J26 ("GND")
   give access to the protected input. J7 takes a 5.5 × 2.1 mm plug; its centre pin is 2.0 mm,
   so the plug sits slightly loose.
-- **Servo supply, J5:** "+" (the pin toward J37) and "-" are marked beside it. J5 has no reverse
+- **Servo supply, J5:** "+" (the pin toward the Nano) and "-" are marked beside it. J5 has no reverse
   protection, so check the polarity before connecting. The rail's 0.8 mm tracks and 2.54 mm
   headers carry about 2-3 A in total across all servo outputs.
 - **Servo rail source, J37:** shunt on 1-2 (5V) runs the servos from the Nano's 5 V; on 2-3 (EXT),
