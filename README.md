@@ -37,6 +37,7 @@ barrel-jack and screw-terminal power input, and a separate servo supply. 68 × 5
   module rail in both positions, and its contacts are rated 0.3 A at 6 V DC (C&K JS Series
   datasheet, revised 01/14/26): keep the modules' total on VCC under 0.3 A, at 5 V or 3.3 V. The
   module sockets' data lines stay at the Nano's 5 V logic in both positions.
+- **J22 (RST–IO2):** a shunt (JP2) ties UART_IO2 to RESET through R1.
 - **J29 (FTDI):** FTDI-adapter order, the adapter's GND on pin 1; its TXD drives the Nano's RX and
   its DTR resets the Nano for uploads. J29 is a female socket, like the adapter's end, so use a
   male-male header or jumper wires. Leave the adapter's VCC unconnected: J29's VCC is the module
