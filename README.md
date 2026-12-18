@@ -95,6 +95,9 @@ The pre-fab checklist is in bread-infra's
 - On the board files as merged by PR #19, 2026-12-15: checks 2, 3 and 5 to 7 (BOM, DRC and
   ERC, footprints, silkscreen, open issues) passed; check 4 (case and outline) does not apply,
   since a Grain has no case format.
+
+Superseded by PR #28, kept for the record:
+
 - Check 6 (silkscreen) passed again on the board files as merged by PR #21, 2026-12-15, which
   renamed the centre legend and printed the VIN rating once.
 - Check 1 passed on commit 136957c, 2026-12-15: main's Docs Pipeline run 49564249992 (bread-infra
