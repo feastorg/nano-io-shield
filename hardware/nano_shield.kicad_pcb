@@ -2949,7 +2949,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/D8{slash}CS3{slash}SS")
+			(net "/D8{slash}CS3")
 			(pinfunction "D8")
 			(pintype "bidirectional")
 			(uuid "21f0b01f-eea6-44ba-a51e-9a9d8f894e9d")
@@ -9378,7 +9378,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/D8{slash}CS3{slash}SS")
+			(net "/D8{slash}CS3")
 			(pinfunction "Pin_6")
 			(pintype "passive")
 			(uuid "86d6ead5-dc22-49f4-afcb-6f6533ee64ee")
@@ -14170,7 +14170,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/D8{slash}CS3{slash}SS")
+			(net "/D8{slash}CS3")
 			(pinfunction "Pin_1")
 			(pintype "passive")
 			(uuid "4dd4c30c-6ad8-40dd-9c46-1749c67fe480")
@@ -18588,7 +18588,7 @@
 		(end 154.1 62.15)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/D8{slash}CS3{slash}SS")
+		(net "/D8{slash}CS3")
 		(uuid "73e5b105-3b03-4379-86db-6597c573964c")
 	)
 	(segment
@@ -18596,7 +18596,7 @@
 		(end 136.945 62.15)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "/D8{slash}CS3{slash}SS")
+		(net "/D8{slash}CS3")
 		(uuid "8de8aea9-918e-4601-9499-f307b40b3cc9")
 	)
 	(via
@@ -18604,7 +18604,7 @@
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "/D8{slash}CS3{slash}SS")
+		(net "/D8{slash}CS3")
 		(uuid "d141491b-0ea7-4582-9fac-44c8db634aff")
 	)
 	(segment
@@ -18612,7 +18612,7 @@
 		(end 157.3 62.15)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/D8{slash}CS3{slash}SS")
+		(net "/D8{slash}CS3")
 		(uuid "15ae4a9a-9136-4692-ac38-5d0d5fedad99")
 	)
 	(segment
@@ -18620,7 +18620,7 @@
 		(end 159.88 71.52)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/D8{slash}CS3{slash}SS")
+		(net "/D8{slash}CS3")
 		(uuid "5d7b3d1b-28dd-4407-932d-c0f04a4c7cc0")
 	)
 	(segment
@@ -18628,7 +18628,7 @@
 		(end 114.15 70.39)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/D8{slash}CS3{slash}SS")
+		(net "/D8{slash}CS3")
 		(uuid "6e3fda7a-24e7-4d75-9bfe-d3a6c6cb44cd")
 	)
 	(segment
@@ -18636,7 +18636,7 @@
 		(end 158.3 69.94)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/D8{slash}CS3{slash}SS")
+		(net "/D8{slash}CS3")
 		(uuid "96123578-e26e-4717-bcbb-d86375cbafcf")
 	)
 	(segment
@@ -18644,7 +18644,7 @@
 		(end 121.265 63.275)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/D8{slash}CS3{slash}SS")
+		(net "/D8{slash}CS3")
 		(uuid "ca90d725-e5c3-4763-a44e-199ddf5d0cf1")
 	)
 	(segment
@@ -18652,7 +18652,7 @@
 		(end 158.3 63.15)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/D8{slash}CS3{slash}SS")
+		(net "/D8{slash}CS3")
 		(uuid "da557689-e31d-44c5-ae00-7e64a34f17af")
 	)
 	(segment
@@ -18660,7 +18660,7 @@
 		(end 129.29 63.275)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "/D8{slash}CS3{slash}SS")
+		(net "/D8{slash}CS3")
 		(uuid "de6430ed-21d6-4051-804e-70e8b91bcc8b")
 	)
 	(segment

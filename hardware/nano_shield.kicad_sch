@@ -9022,7 +9022,7 @@
 		)
 		(uuid "0d618557-2751-464f-9955-32fece79afe3")
 	)
-	(label "D8{slash}CS3{slash}SS"
+	(label "D8{slash}CS3"
 		(at 81.28 92.71 0)
 		(effects
 			(font
@@ -9112,7 +9112,7 @@
 		)
 		(uuid "1d887b7f-62c2-4c2d-a7a5-c3b5a281930e")
 	)
-	(label "D8{slash}CS3{slash}SS"
+	(label "D8{slash}CS3"
 		(at 85.09 170.18 0)
 		(effects
 			(font
