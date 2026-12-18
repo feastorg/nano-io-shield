@@ -41,8 +41,8 @@ barrel-jack and screw-terminal power input, and a separate servo supply. 68 × 5
 ## Bill of materials
 
 The schematic is the BOM: each part carries its manufacturer and MPN, and J38/J39 (the Nano's
-two 1×15 female sockets) and JP1 (J37's shunt) are BOM-only parts, not on the board. `just bom`
-writes `build/bom.csv`, one row per value, footprint and MPN; without `just`:
+two 1×15 female sockets) and JP1/JP2 (the shunts for J37 and J22) are BOM-only parts, not on the
+board. `just bom` writes `build/bom.csv`, one row per value, footprint and MPN; without `just`:
 
 ```sh
 kicad-cli sch export bom --fields "Reference,Value,Footprint,Manufacturer,MPN,QUANTITY" \
@@ -66,8 +66,8 @@ packs them as `nano-io-shield-r1-jlc.zip`. To order:
 2. Upload `nano-io-shield_JLC_gerbers.zip`, with the delivery format "Single PCB", and set the
    rest of the form from the order sheet. Leave PCB Assembly off.
 3. Buy the parts from `nano-io-shield_hand_assembly.csv`. It lists every part, the ones on the
-   board and J38, J39 (the Nano's sockets) and JP1 (J37's shunt), which are only in the
-   schematic.
+   board and J38, J39 (the Nano's sockets) and JP1, JP2 (the shunts for J37 and J22), which are
+   only in the schematic.
 
 ## Before ordering
 
