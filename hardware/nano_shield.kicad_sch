@@ -5113,7 +5113,7 @@
 		)
 		(uuid "fb8a7500-e059-4178-bfc3-e3c630822218")
 	)
-	(text "Not on the board: the Nano's two\n1x15 sockets and J37's shunt"
+	(text "Not on the board: the Nano's two\n1x15 sockets and the shunts for J37 and J22"
 		(exclude_from_sim no)
 		(at 195.58 27.94 0)
 		(effects
@@ -20127,6 +20127,103 @@
 			(project "nano_shield"
 				(path "/2320dddc-0d7f-48b3-960d-10e5c83b6afd"
 					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+		(symbol
+		(lib_id "Mechanical:Housing")
+		(at 199.39 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fbe327d5-0f2c-478c-aefd-79cf566f798d")
+		(property "Reference" "JP2"
+			(at 203.2 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Shunt_2.54mm"
+			(at 203.2 64.135 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Housing"
+			(at 199.39 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "QPC02SXGN-RC"
+			(at 199.39 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Sullins"
+			(at 199.39 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "nano_shield"
+				(path "/2320dddc-0d7f-48b3-960d-10e5c83b6afd"
+					(reference "JP2")
 					(unit 1)
 				)
 			)
