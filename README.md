@@ -8,7 +8,7 @@ barrel-jack and screw-terminal power input, and a separate servo supply. 68 × 5
 
 ## Status
 
-- Revision: r1, not yet ordered. Ordered from JLC as a bare PCB, with no JLC assembly, and
+- Revision: r1, tagged at edd43d8, not yet ordered. Ordered from JLC as a bare PCB, with no JLC assembly, and
   hand-assembled.
 - Known issues: [open issues](https://github.com/feastorg/nano-io-shield/issues).
 
@@ -79,17 +79,16 @@ packs them as `nano-io-shield-r1-jlc.zip`. To order:
 The pre-fab checklist is in bread-infra's
 [jlc-ordering.md](https://github.com/feastorg/bread-infra/blob/main/docs/jlc-ordering.md#pre-fab-checklist).
 
-- [ ] Pre-fab checklist: open again. The pre-order review's fixes, merged by PR #28 (J5 and J33
-  turned to face off the board, the copper and silk cleanup, the D8/CS3 net name and J22's
-  shunt), supersede the board files checked at 136957c. The box stays unticked until check 8
-  passes on edd43d8.
+- [x] Pre-fab checklist passed on commit edd43d8, 2026-12-23, tagged `r1`. PR #28's pre-order fixes
+  (J5 and J33 turned to face off the board, the copper and silk cleanup, the D8/CS3 net name and
+  J22's shunt) supersede the board files checked at 136957c.
 - Check 1 passed on commit edd43d8, 2026-12-17: main's Docs Pipeline run 50216029244 is green,
   and its order sheet starts `Ready to order`, stamped `github.com/feastorg/nano-io-shield r1
   edd43d8`: a bare board, the Gerber zip the board alone, ordered as "Single PCB", 57 parts by
   hand.
 - Check 6 (silkscreen) passed on the board files as merged by PR #28: the J5 and J33 "+"/"-"
   legends and the connector references.
-- Check 8 waits for the owner's sign-off on the renders of main's build at edd43d8 on the
+- Check 8 passed on 2026-12-23: I signed off the renders of main's build at edd43d8 on the
   board's site, [board top](https://feastorg.github.io/nano-io-shield/renders/board_top.png)
   and [board bottom](https://feastorg.github.io/nano-io-shield/renders/board_bottom.png).
 - On the board files as merged by PR #19, 2026-12-15: checks 2, 3 and 5 to 7 (BOM, DRC and
