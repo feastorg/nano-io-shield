@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "nano-io-shield")
-		(date "2026-12")
-		(rev "r1")
+		(date "2026-12-24")
+		(rev "r2")
 	)
 	(lib_symbols
 		(symbol "Connector:Barrel_Jack_Switch"
