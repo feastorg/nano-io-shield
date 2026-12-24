@@ -8,8 +8,9 @@ barrel-jack and screw-terminal power input, and a separate servo supply. 68 × 5
 
 ## Status
 
-- Revision: r1, tagged at edd43d8, not yet ordered. Ordered from JLC as a bare PCB, with no JLC assembly, and
-  hand-assembled.
+- Revision: r2, not yet ordered. **Do not order r1**: the barrel jack's rear terminal does not fit its
+  slot ([#35](https://github.com/feastorg/nano-io-shield/issues/35)). Ordered from JLC as a bare PCB,
+  with no JLC assembly, and hand-assembled.
 - Known issues: [open issues](https://github.com/feastorg/nano-io-shield/issues).
 
 ## Building and using
@@ -69,7 +70,7 @@ order sheet's "PCB assembly" line reads "none, a bare board".
 The Docs Pipeline's `make pcb_fab` writes the order files to `hardware/Generated/JLC/`, in each
 run's `kibot-site` artifact; a release (bread-infra's
 [Releasing a board](https://github.com/feastorg/bread-infra/blob/main/docs/jlc-ordering.md#releasing-a-board))
-packs them as `nano-io-shield-r1-jlc.zip`. To order:
+packs them as `nano-io-shield-r2-jlc.zip`. To order:
 
 1. Read `nano-io-shield_JLC_order.md`: it must start `Ready to order`.
 2. Upload `nano-io-shield_JLC_gerbers.zip`, with the delivery format "Single PCB", and set the
@@ -83,7 +84,16 @@ packs them as `nano-io-shield-r1-jlc.zip`. To order:
 The pre-fab checklist is in bread-infra's
 [jlc-ordering.md](https://github.com/feastorg/bread-infra/blob/main/docs/jlc-ordering.md#pre-fab-checklist).
 
-- [x] Pre-fab checklist passed on commit edd43d8, 2026-12-23, tagged `r1`. PR #28's pre-order fixes
+- [ ] Pre-fab checklist passed on commit <sha>, <YYYY-MM-DD>
+
+r2 changes one thing on r1's board: J7 pad 1 has a 1.0 x 3.5 mm slot in a 3.5 x 4.3 mm pad, as Same Sky's
+PJ-002AH drawing asks (rev 1.09, page 2), instead of the 3.0 mm slot of KiCad's stock footprint. Keep the edit
+when updating footprints. Every other through-hole part fits its holes by its maker's drawing; no real part has
+been tried. Hold a PJ-002AH against a 1:1 print before ordering.
+
+The record of r1, kept for reference. Its footprint check missed J7:
+
+- Pre-fab checklist passed on commit edd43d8, 2026-12-23, tagged `r1`. PR #28's pre-order fixes
   (J5 and J33 turned to face off the board, the copper and silk cleanup, the D8/CS3 net name and
   J22's shunt) supersede the board files checked at 136957c.
 - Check 1 passed on commit edd43d8, 2026-12-17: main's Docs Pipeline run 50216029244 is green,
