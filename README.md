@@ -28,6 +28,10 @@ barrel-jack and screw-terminal power input, and a separate servo supply. 68 × 5
 - **Servo supply, J5:** "+" (the pin toward the Nano) and "-" are marked beside it. J5 has no reverse
   protection, so check the polarity before connecting. The rail's 0.8 mm tracks and 2.54 mm
   headers carry about 2-3 A in total across all servo outputs.
+- **Swapped supply wires with USB connected:** Q1 is only in the + line. Reversed wires at J5, J7 or
+  J33 put the supply's + on the board's ground. If the supply shares a ground with the computer on
+  USB, or with a second supply, that shorts it through their ground, and Q1 does not stop it. Fuse
+  the supply at its +, and check the polarity with only that supply connected.
 - **Servo rail source, J37:** shunt on 1-2 (5V) runs the servos from the Nano's 5 V; on 2-3 (EXT),
   from the servo supply on J5. On 1-2 the servos share the Nano's 5 V: from USB about 500 mA,
   less what the Nano, U1 and the modules draw, which one servo's stall current can exceed. Run
