@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "nano-io-shield")
-		(date "2026-12-24")
+		(date "2026-12-26")
 		(rev "r2")
 	)
 	(lib_symbols
@@ -1952,6 +1952,172 @@
 					(at 0 -3.81 90)
 					(length 2.794)
 					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_Zener"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Zener"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Zener diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Zener_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Zener_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5351,13 +5517,25 @@
 		(uuid "ee542381-75e8-4e29-b97f-59a76e40761f")
 	)
 	(junction
+		(at 59.69 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "66036d62-a2fd-4e23-8d93-f4ebef783ede")
+	)
+	(junction
+		(at 64.77 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4bbfaa94-74ae-4de7-92ee-3ee7338c82fe")
+	)
+	(junction
 		(at 62.23 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "71fcb4d6-44a4-47ff-94a0-46526d2b4efb")
 	)
 	(junction
-		(at 67.31 46.99)
+		(at 68.58 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "36151517-abc8-4c7b-a89a-53f3c2d40c0c")
@@ -5489,7 +5667,7 @@
 		(uuid "3acf0be2-a3f3-45ed-887d-5f812007f92d")
 	)
 	(junction
-		(at 67.31 35.56)
+		(at 68.58 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "43eb70cb-6334-4fcb-96c2-43ae2eeddb80")
@@ -5789,6 +5967,16 @@
 	(no_connect
 		(at 118.11 74.93)
 		(uuid "f9b0e67b-acf9-4d13-9d29-f1663494afbb")
+	)
+	(wire
+		(pts
+			(xy 59.69 43.18) (xy 64.77 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9116abab-b6ed-460a-a2cb-e398d3150946")
 	)
 	(wire
 		(pts
@@ -6574,7 +6762,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 45.72) (xy 67.31 46.99)
+			(xy 68.58 45.72) (xy 68.58 46.99)
 		)
 		(stroke
 			(width 0)
@@ -7044,7 +7232,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 35.56) (xy 67.31 35.56)
+			(xy 64.77 35.56) (xy 68.58 35.56)
 		)
 		(stroke
 			(width 0)
@@ -7304,7 +7492,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 35.56) (xy 82.55 35.56)
+			(xy 68.58 35.56) (xy 82.55 35.56)
 		)
 		(stroke
 			(width 0)
@@ -7864,7 +8052,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 46.99) (xy 67.31 48.26)
+			(xy 68.58 46.99) (xy 68.58 48.26)
 		)
 		(stroke
 			(width 0)
@@ -7934,7 +8122,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 46.99) (xy 67.31 46.99)
+			(xy 82.55 46.99) (xy 68.58 46.99)
 		)
 		(stroke
 			(width 0)
@@ -8344,7 +8532,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 38.1) (xy 67.31 35.56)
+			(xy 68.58 38.1) (xy 68.58 35.56)
 		)
 		(stroke
 			(width 0)
@@ -9818,7 +10006,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 67.31 48.26 0)
+		(at 68.58 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9828,7 +10016,7 @@
 		(dnp no)
 		(uuid "08f5cf99-0f0e-4c09-8783-126597004ddc")
 		(property "Reference" "#PWR017"
-			(at 67.31 54.61 0)
+			(at 68.58 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9839,7 +10027,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 67.31 51.816 0)
+			(at 68.58 51.816 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9849,7 +10037,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 67.31 48.26 0)
+			(at 68.58 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9860,7 +10048,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 48.26 0)
+			(at 68.58 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9871,7 +10059,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 67.31 48.26 0)
+			(at 68.58 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17980,7 +18168,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 67.31 41.91 0)
+		(at 68.58 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17991,7 +18179,7 @@
 		(fields_autoplaced yes)
 		(uuid "f78a856d-c3c2-449b-8f25-8bb6c7d94173")
 		(property "Reference" "C3"
-			(at 71.12 39.7509 0)
+			(at 70.485 37.592 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18002,7 +18190,7 @@
 			)
 		)
 		(property "Value" "47u 25V"
-			(at 71.12 42.2909 0)
+			(at 70.485 39.751 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18013,7 +18201,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.8"
-			(at 68.2752 45.72 0)
+			(at 69.5452 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18024,7 +18212,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 41.91 0)
+			(at 68.58 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18035,7 +18223,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 67.31 41.91 0)
+			(at 68.58 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18046,7 +18234,7 @@
 			)
 		)
 		(property "MPN" "EEEFK1E470P"
-			(at 67.31 41.91 0)
+			(at 68.58 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18057,7 +18245,7 @@
 			)
 		)
 		(property "Manufacturer" "Panasonic"
-			(at 67.31 41.91 0)
+			(at 68.58 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18068,7 +18256,7 @@
 			)
 		)
 		(property "LCSC" "hand"
-			(at 67.31 41.91 0)
+			(at 68.58 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19759,6 +19947,230 @@
 			)
 		)
 	)
+	(symbol
+		(lib_id "Device:R")
+		(at 54.61 43.18 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "01e16d56-20af-48c6-b197-d29ba43a7c90")
+		(property "Reference" "R2"
+			(at 54.61 41.021 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 54.61 45.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 54.61 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 54.61 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0710KL"
+			(at 54.61 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 54.61 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 54.61 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6103d37f-3584-4107-9e0b-cd12af057d87")
+		)
+		(pin "2"
+			(uuid "b4e1df82-5748-4b52-861b-99ef165bdf26")
+		)
+		(instances
+			(project "nano_shield"
+				(path "/2320dddc-0d7f-48b3-960d-10e5c83b6afd"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 64.77 39.37 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4f5f326a-a704-4fec-b0ea-cf0df40a91fa")
+		(property "Reference" "D1"
+			(at 64.77 33.401 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BZT52C15"
+			(at 65.405 31.115 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 64.77 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds18004.pdf"
+			(at 64.77 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Zener diode, 15 V (13.8-15.6 V at 5 mA), 370 mW, SOD-123"
+			(at 64.77 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BZT52C15-7-F"
+			(at 64.77 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Inc"
+			(at 64.77 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 64.77 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bdcf3c7f-dc48-42bd-bde5-4b3cd1cc0791")
+		)
+		(pin "2"
+			(uuid "c13dbefc-5328-47cd-bc0f-251c2fb0d8a0")
+		)
+		(instances
+			(project "nano_shield"
+				(path "/2320dddc-0d7f-48b3-960d-10e5c83b6afd"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(wire
 		(pts
 			(xy 50.8 43.18) (xy 50.8 48.26)
@@ -19830,16 +20242,6 @@
 			(justify left bottom)
 		)
 		(uuid "ffe861cf-19ec-4920-8d1c-2027a19995d7")
-	)
-	(wire
-		(pts
-			(xy 50.8 43.18) (xy 58.42 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa0f1646-3d49-4bb2-95f1-3f56c9cf4732")
 	)
 	(symbol
 		(lib_id "Mechanical:Housing")

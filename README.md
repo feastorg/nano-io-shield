@@ -20,7 +20,8 @@ barrel-jack and screw-terminal power input, and a separate servo supply. 68 × 5
   are under it. Solder them before the two 1×15 female sockets for A1. C11 sits under the Nano's USB
   end: check its 6.2 mm against the underside of the Nano in use, since some CH340 clones carry
   a crystal about 4.2 mm tall over that spot. Solder Q1 before J7 and C3, which leave little
-  room beside it.
+  room beside it. Solder D1 and R2, on the other side of C3, before C3 too. D1's cathode band points
+  at the "D1" on the board, toward the Nano.
 - **VIN, J7 or J33:** the barrel jack or the screw terminal, 7–12 V (7–9 V keeps the Nano's
   regulator cool), one at a time: they are joined ahead of Q1, which protects the board from a
   reversed input on either, but not one supply from the other. J25 ("VIN") and J26 ("GND")
@@ -86,10 +87,17 @@ The pre-fab checklist is in bread-infra's
 
 - [ ] Pre-fab checklist passed on commit <sha>, <YYYY-MM-DD>
 
-r2 changes one thing on r1's board: J7 pad 1 has a 1.0 x 3.5 mm slot in a 3.5 x 4.3 mm pad, as Same Sky's
-PJ-002AH drawing asks (rev 1.09, page 2), instead of the 3.0 mm slot of KiCad's stock footprint. Keep the edit
-when updating footprints. Every other through-hole part fits its holes by its maker's drawing; no real part has
-been tried. Hold a PJ-002AH against a 1:1 print before ordering.
+r2 changes two things on r1's board:
+
+- J7 pad 1 has a 1.0 x 3.5 mm slot in a 3.5 x 4.3 mm pad, as Same Sky's PJ-002AH drawing asks (rev 1.09,
+  page 2), instead of the 3.0 mm slot of KiCad's stock footprint. Keep the edit when updating footprints.
+  Every other through-hole part fits its holes by its maker's drawing; no real part has been tried. Hold a
+  PJ-002AH against a 1:1 print before ordering.
+- Q1's gate goes to ground through R2 (10k), with D1 (BZT52C15, a 15 V zener) from gate to source
+  ([#29](https://github.com/feastorg/nano-io-shield/issues/29)). r1 tied the gate straight to ground, so the
+  whole input voltage was on it, and the AO3407A allows 20 V. D1 holds it under 17 V. It protects Q1's gate
+  only: the Nano still gets whatever is on VIN, so the input stays 7–12 V. Calculated and simulated, not
+  tried on a board.
 
 The record of r1, kept for reference. Its footprint check missed J7:
 
