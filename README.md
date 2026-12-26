@@ -8,7 +8,7 @@ barrel-jack and screw-terminal power input, and a separate servo supply. 68 × 5
 
 ## Status
 
-- Revision: r2, not yet ordered. **Do not order r1**: the barrel jack's rear terminal does not fit its
+- Revision: r2, tagged at e07b3d9, not yet ordered. **Do not order r1**: the barrel jack's rear terminal does not fit its
   slot ([#35](https://github.com/feastorg/nano-io-shield/issues/35)). Ordered from JLC as a bare PCB,
   with no JLC assembly, and hand-assembled.
 - Known issues: [open issues](https://github.com/feastorg/nano-io-shield/issues).
@@ -85,14 +85,29 @@ packs them as `nano-io-shield-r2-jlc.zip`. To order:
 The pre-fab checklist is in bread-infra's
 [jlc-ordering.md](https://github.com/feastorg/bread-infra/blob/main/docs/jlc-ordering.md#pre-fab-checklist).
 
-- [ ] Pre-fab checklist passed on commit <sha>, <YYYY-MM-DD>
+- [x] Pre-fab checklist passed on commit e07b3d9, 2026-12-26, tagged `r2`
+
+1. Build and order sheet: main's Docs Pipeline run
+   [51983049290](https://github.com/feastorg/nano-io-shield/actions/runs/51983049290) is green, and its
+   order sheet starts `Ready to order`: a bare board, with 59 parts by hand.
+2. BOM: every line of the hand-assembly list has an MPN.
+3. DRC and ERC: 0 errors, 0 unconnected, 0 parity. DRC's 19 warnings are 11 lib_footprint_mismatch
+   and 8 silk_edge_clearance.
+4. Case and outline: does not apply. A Grain has no case format.
+5. Footprints: J7 matches Same Sky's PJ-002AH drawing (rev 1.09, page 2) in slot sizes, positions,
+   orientation and pin numbers, on the board and in the order's drill file. Its terminals are at most
+   3.10 mm (1) and 2.60 mm (2 and 3) wide, in slots of 3.50 and 3.00 mm. The drawing does not label
+   slot 2's length. The other through-hole parts fit their holes by their makers' drawings.
+6. Silkscreen: D1's cathode bar is at its +VIN pad, and D1, R2 and Q1 are legible.
+7. Open issues: only #35, fixed by this revision.
+8. Renders: signed off on 2026-12-26 from the same board files, before the commit in the source stamp
+   changed: [board top](https://feastorg.github.io/nano-io-shield/renders/board_top.png),
+   [board bottom](https://feastorg.github.io/nano-io-shield/renders/board_bottom.png).
 
 r2 changes two things on r1's board:
 
 - J7 pad 1 has a 1.0 x 3.5 mm slot in a 3.5 x 4.3 mm pad, as Same Sky's PJ-002AH drawing asks (rev 1.09,
   page 2), instead of the 3.0 mm slot of KiCad's stock footprint. Keep the edit when updating footprints.
-  Every other through-hole part fits its holes by its maker's drawing; no real part has been tried. Hold a
-  PJ-002AH against a 1:1 print before ordering.
 - Q1's gate goes to ground through R2 (10k), with D1 (BZT52C15, a 15 V zener) from gate to source
   ([#29](https://github.com/feastorg/nano-io-shield/issues/29)). r1 tied the gate straight to ground, so the
   whole input voltage was on it, and the AO3407A allows 20 V. D1 holds it under 17 V. It protects Q1's gate
